@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-18",
+ "stand": "2026-11-25",
  "hinweis": "Schema: typ event|angebot|hilfe|spot · tags[] · quelle (Beleg-URL) · link (CTA) · hot (beliebt) · hinzu (Aufnahmedatum) · saison {von,bis als MM-TT, jaehrlich wiederkehrend} · fest:true = wird vom Auto-Update nie geloescht.",
  "pins": [
   {
@@ -848,59 +848,6 @@
    "fest": true
   },
   {
-   "id": "reitwm",
-   "typ": "event",
-   "titel": "Reit-WM: FEI World Championships",
-   "text": "13 Tage Weltmeisterschaft in 6 Disziplinen — 650 Athleten, 800 Pferde, das größte Sportereignis des Jahres in NRW. Allianz Park Soers.",
-   "lng": 6.0925,
-   "lat": 50.7972,
-   "start": "2026-08-11",
-   "ende": "2026-08-23",
-   "meta": "Soers",
-   "tags": [
-    "sport"
-   ],
-   "link": "https://www.aachen2026.com",
-   "quelle": "https://www.aachen2026.com",
-   "hot": true,
-   "hinzu": "2026-08-07"
-  },
-  {
-   "id": "wm-special",
-   "typ": "event",
-   "titel": "Aachen WM Special — Kultur-Rahmenprogramm",
-   "text": "Kostenloses Rahmenprogramm zur Reit-WM in der Innenstadt: Konzerte auf zwei Bühnen, Theater, Tanz, Kunstaktionen. Täglich ab 11 Uhr Food-Markt auf Katschhof und Münsterplatz.",
-   "lng": 6.0836,
-   "lat": 50.7757,
-   "start": "2026-08-11",
-   "ende": "2026-08-23",
-   "meta": "Innenstadt · Eintritt frei",
-   "tags": [
-    "kultur",
-    "musik",
-    "markt"
-   ],
-   "quelle": "https://www.aachen.de/aachen-entdecken/typisch-aachen/aachen-wm-special/",
-   "hot": true,
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "ar-route",
-   "typ": "event",
-   "titel": "AR-Kunstroute zur WM",
-   "text": "Kostenlose Augmented-Reality-Route durch die Stadt: Elisengarten, Büchel, Suermondt-Ludwig-Museum, NAK-Park bis zur Soers.",
-   "lng": 6.0865,
-   "lat": 50.7743,
-   "start": "2026-08-11",
-   "ende": "2026-08-23",
-   "meta": "kostenlos",
-   "tags": [
-    "kultur"
-   ],
-   "quelle": "https://www.aachen.de/aachen-entdecken/typisch-aachen/aachen-wm-special/",
-   "hinzu": "2026-08-07"
-  },
-  {
    "id": "alemannia-meppen",
    "typ": "event",
    "titel": "Alemannia – SV Meppen",
@@ -1172,202 +1119,6 @@
    "hinzu": "2026-08-08"
   },
   {
-   "id": "wm-markt-knallblech",
-   "typ": "event",
-   "titel": "Knallblech (WM-Bühne Markt)",
-   "text": "Brass-Band auf dem Marktplatz. Eintritt frei.",
-   "lng": 6.0838,
-   "lat": 50.776,
-   "start": "2026-08-20",
-   "meta": "Markt · 20:30 · frei",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.aachen.de/aachen-entdecken/typisch-aachen/aachen-wm-special/",
-   "quelle": "https://aachen-kalender.de/event/aachen-wm-special-knallblech/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "wm-markt-harris-ford",
-   "typ": "event",
-   "titel": "Harris & Ford (WM-Bühne Markt)",
-   "text": "Hardstyle- und EDM-Duo auf dem Marktplatz. Eintritt frei.",
-   "lng": 6.0838,
-   "lat": 50.776,
-   "start": "2026-08-21",
-   "meta": "Markt · 20:30 · frei",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.aachen.de/aachen-entdecken/typisch-aachen/aachen-wm-special/",
-   "quelle": "https://aachen-kalender.de/event/aachen-wm-special-harris-ford/",
-   "hot": true,
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "anna-orgel-berden",
-   "typ": "event",
-   "titel": "SommerOrgelKonzert: Poppeia Berden",
-   "text": "Orgelkonzert in der Annakirche. Beginn 19:30 Uhr.",
-   "lng": 6.082,
-   "lat": 50.7768,
-   "start": "2026-08-21",
-   "meta": "Annakirche · 19:30",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/sommerorgelkonzerte-poppeia-berden/",
-   "quelle": "https://aachen-kalender.de/event/sommerorgelkonzerte-poppeia-berden/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "europa-fluid",
-   "typ": "event",
-   "titel": "FLUID",
-   "text": "Elektronische Clubnacht im Kellergewölbe. Ab 22 Uhr.",
-   "lng": 6.0810781,
-   "lat": 50.7665207,
-   "start": "2026-08-21",
-   "meta": "Dein Hotel Europa · 22 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.deinhoteleuropa.de/programm/",
-   "quelle": "https://www.deinhoteleuropa.de/programm/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "apollo-charts",
-   "typ": "event",
-   "titel": "Charts Party",
-   "text": "Partynacht mit aktuellen Charts im Apollo. Einlass ab 23 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-08-21",
-   "meta": "Apollo · 23 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://apollo-aachen.de/club/events/",
-   "quelle": "https://apollo-aachen.de/club/events/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "wm-markt-elton-joels",
-   "typ": "event",
-   "titel": "Elton and the Joels (WM-Bühne Markt)",
-   "text": "Tribute an Elton John und Billy Joel auf dem Marktplatz. Eintritt frei.",
-   "lng": 6.0838,
-   "lat": 50.776,
-   "start": "2026-08-22",
-   "meta": "Markt · 20:30 · frei",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.aachen.de/aachen-entdecken/typisch-aachen/aachen-wm-special/",
-   "quelle": "https://aachen-kalender.de/event/aachen-wm-special-elton-and-the-joels/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "elisengarten-klangkarre-2208",
-   "typ": "event",
-   "titel": "Klangkarre im Elisengarten (22.8.)",
-   "text": "Mobiles Straßenmusikformat, zwei Durchgänge ab 15:30 und 17 Uhr.",
-   "lng": 6.0857,
-   "lat": 50.7752,
-   "start": "2026-08-22",
-   "meta": "Elisengarten · 15:30 + 17 Uhr · frei",
-   "tags": [
-    "musik",
-    "familie"
-   ],
-   "link": "https://aachen-kalender.de/event/klangkarre/2026-08-22/1/",
-   "quelle": "https://aachen-kalender.de/event/klangkarre/2026-08-22/1/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "apollo-rewind",
-   "typ": "event",
-   "titel": "Rewind",
-   "text": "Clubnacht im Apollo. Einlass ab 23 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-08-22",
-   "meta": "Apollo · 23 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://apollo-aachen.de/club/events/",
-   "quelle": "https://apollo-aachen.de/club/events/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "wm-markt-somebody-wrong",
-   "typ": "event",
-   "titel": "Somebody Wrong Bluesband",
-   "text": "Blues auf dem Marktplatz, im Rahmenprogramm der Reit-WM. Ab 18 Uhr, Eintritt frei.",
-   "lng": 6.0838,
-   "lat": 50.776,
-   "start": "2026-08-23",
-   "meta": "Markt · 18 Uhr · frei",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.aachen.de/aachen-entdecken/typisch-aachen/aachen-wm-special/",
-   "quelle": "https://aachen-kalender.de/event/reit-wm-2026-rahmenprogramm-somebody-wrong-bluesband/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "wm-markt-lagerfeuer-trio",
-   "typ": "event",
-   "titel": "Lagerfeuer-Trio — Abschluss der WM-Reihe",
-   "text": "Letztes Konzert der Gratis-Reihe auf dem Marktplatz. Eintritt frei.",
-   "lng": 6.0838,
-   "lat": 50.776,
-   "start": "2026-08-23",
-   "meta": "Markt · 20:30 · frei",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.aachen.de/aachen-entdecken/typisch-aachen/aachen-wm-special/",
-   "quelle": "https://aachen-kalender.de/event/aachen-wm-special-lagerfeuer-trio/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "dom-orgeltage-auftakt",
-   "typ": "event",
-   "titel": "Orgeltage im Aachener Dom — Auftakt",
-   "text": "Beginn der Orgeltage im Dom. Konzertbeginn 19 Uhr.",
-   "lng": 6.0839,
-   "lat": 50.7746,
-   "start": "2026-08-25",
-   "meta": "Aachener Dom · 19 Uhr",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/orgeltage-im-aachener-dom-auftakt/",
-   "quelle": "https://aachen-kalender.de/event/orgeltage-im-aachener-dom-auftakt/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "apollo-salsa-2608",
-   "typ": "event",
-   "titel": "Salsa Afterwork (26.8.)",
-   "text": "Salsa-Abend im Apollo. Ab 19 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-08-26",
-   "meta": "Apollo · 19 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://apollo-aachen.de/club/events/",
-   "quelle": "https://apollo-aachen.de/club/events/",
-   "hinzu": "2026-08-08"
-  },
-  {
    "id": "dom-orgeltage-madrzak",
    "typ": "event",
    "titel": "Orgeltage: Stefan Madrzak",
@@ -1428,57 +1179,6 @@
    "ende": "2026-08-27",
    "meta": "Burg Frankenberg",
    "tags": [
-    "kultur"
-   ],
-   "link": "https://burgfrankenberg.de/programm/",
-   "quelle": "https://burgfrankenberg.de/programm/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "domkeller-hufkultur",
-   "typ": "event",
-   "titel": "Hufkultur-Tage im Domkeller",
-   "text": "Drei Tage Musikprogramm mit wechselnden Acts, begleitend zur Reit-WM. Ab 18 Uhr.",
-   "lng": 6.0853144,
-   "lat": 50.775721,
-   "start": "2026-08-19",
-   "ende": "2026-08-21",
-   "meta": "Domkeller · ab 18 Uhr",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "link": "https://www.domkeller.de/",
-   "quelle": "https://www.domkeller.de/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "europa-soundschwestern",
-   "typ": "event",
-   "titel": "Sound Schwestern — FLINTA-Kollektiv",
-   "text": "Clubnacht des FLINTA-DJ-Kollektivs im Kellergewölbe. Start 22 Uhr.",
-   "lng": 6.0810781,
-   "lat": 50.7665207,
-   "start": "2026-08-22",
-   "meta": "Dein Hotel Europa · 22 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.deinhoteleuropa.de/programm/",
-   "quelle": "https://www.deinhoteleuropa.de/programm/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "burg-fuchs",
-   "typ": "event",
-   "titel": "Eine Party für den Fuchs (Figurentheater)",
-   "text": "Figurentheater von Ute Kahmann für Kinder im Burghof. Beginn 15 Uhr.",
-   "lng": 6.1038202,
-   "lat": 50.7678212,
-   "start": "2026-08-23",
-   "meta": "Burg Frankenberg · 15 Uhr",
-   "tags": [
-    "familie",
     "kultur"
    ],
    "link": "https://burgfrankenberg.de/programm/",
@@ -2291,36 +1991,6 @@
    "hinzu": "2026-08-16"
   },
   {
-   "id": "aachener-waldwochen-am-kukuk-2026-08-24",
-   "typ": "event",
-   "titel": "Aachener Waldwochen am KuKuK",
-   "text": "Waldpädagogin Ute Reifferscheidt führt Kinder zwischen sieben und zwölf Jahren in den Aachener Wald, um Tierspuren zu suchen und die Natur zu entdecken.",
-   "lng": 6.169,
-   "lat": 50.696,
-   "start": "2026-08-24",
-   "meta": "KuKuK, Eupener Straße 420 · 11:00-15:00 Uhr",
-   "tags": [
-    "natur"
-   ],
-   "quelle": "https://kingkalli.de/veranstaltungsort/kukuk-kunst-kultur-koepfchen/",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "sundowner-mit-dj-michael-georgi-2026-08-21",
-   "typ": "event",
-   "titel": "Sundowner mit DJ Michael Georgi",
-   "text": "Entspannter Sommerabend mit DJ-Set am ehemaligen Zollhaus KuKuK direkt an der deutsch-belgischen Grenze.",
-   "lng": 6.169,
-   "lat": 50.696,
-   "start": "2026-08-21",
-   "meta": "KuKuK, Eupener Straße 420 · 18:30 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "quelle": "https://kukukandergrenze.eu/",
-   "hinzu": "2026-08-16"
-  },
-  {
    "id": "bluesaders-konzert-2026-08-28",
    "typ": "event",
    "titel": "Bluesaders – Konzert",
@@ -2349,22 +2019,6 @@
    ],
    "quelle": "https://kukukandergrenze.eu/",
    "hinzu": "2026-08-16"
-  },
-  {
-   "id": "h2o-punkrock-festival-2026-08-22",
-   "typ": "event",
-   "titel": "H2O (Punkrock-Festival)",
-   "text": "Die New Yorker Hardcore-Band H2O gibt ein Open-Air-Konzert auf dem Lindenplatz. Support-Acts ergänzen das Punkrock-Programm im Herzen des Pontviertels.",
-   "lng": 6.079,
-   "lat": 50.7768,
-   "start": "2026-08-22",
-   "meta": "Lindenplatz Aachen · 11:00 Uhr",
-   "tags": [
-    "musik",
-    "fest"
-   ],
-   "quelle": "https://www.livegigs.de/h2o",
-   "hinzu": "2026-08-17"
   },
   {
    "id": "elena-uhlig-fritz-karl-die-ehe-2026-08-29",
@@ -17370,6 +17024,714 @@
    "link": "https://mubu.ac/event/beats-beyond-borders/",
    "quelle": "https://mubu.ac/event/beats-beyond-borders/",
    "hinzu": "2026-11-18"
+  },
+  {
+   "id": "kk-ludwig-forum-inside-museum-depotfuehrung-2026-12-01",
+   "typ": "event",
+   "titel": "Inside Museum – Depotführung",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.1017334,
+   "lat": 50.7811145,
+   "start": "2026-12-01",
+   "meta": "Ludwig Forum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://ludwigforum.de/event/inside-museum-depotfuehrung/",
+   "quelle": "https://ludwigforum.de/event/inside-museum-depotfuehrung/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "kk-centre-charlemagne-rom-in-bronze-kaiserportraets-von-wil-va-2026-12-04",
+   "typ": "event",
+   "titel": "Rom in Bronze – Kaiserporträts von Wil van der Laan",
+   "text": "Eröffnung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2026-12-04",
+   "ende": "2027-03-13",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/rom-in-bronze-kaiserportraets-von-wil-van-der-laan-2/",
+   "quelle": "https://centre-charlemagne.eu/termin/rom-in-bronze-kaiserportraets-von-wil-van-der-laan-2/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "kk-ludwig-forum-fahnenwald-2027-01-05",
+   "typ": "event",
+   "titel": "Fahnenwald",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.1017334,
+   "lat": 50.7811145,
+   "start": "2027-01-05",
+   "meta": "Ludwig Forum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://ludwigforum.de/event/fahnenwald/",
+   "quelle": "https://ludwigforum.de/event/fahnenwald/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "kk-ludwig-forum-taschenlampenfuehrung-2027-01-08",
+   "typ": "event",
+   "titel": "Taschenlampenführung",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.1017334,
+   "lat": 50.7811145,
+   "start": "2027-01-08",
+   "ende": "2027-01-22",
+   "meta": "Ludwig Forum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://ludwigforum.de/event/taschenlampenfuehrung-2/",
+   "quelle": "https://ludwigforum.de/event/taschenlampenfuehrung-2/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "ono-cliq-weihnaachten-2026-2026-12-19",
+   "typ": "event",
+   "titel": "$ONO$ CLIQ • WeihnAAchten 2026",
+   "text": "Konzert in Musikbunker Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.1035274,
+   "lat": 50.7672224,
+   "start": "2026-12-19",
+   "meta": "Musikbunker Aachen · 19:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/ono-cliq-weihnaachten-2026-0/",
+   "quelle": "https://rausgegangen.de/events/ono-cliq-weihnaachten-2026-0/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "karaoke-2026-11-25",
+   "typ": "event",
+   "titel": "KARAOKE",
+   "text": "Party in Barbarossa Aachen, Beginn 20:00 Uhr.",
+   "lng": 6.0925,
+   "lat": 50.7714,
+   "start": "2026-11-25",
+   "meta": "Barbarossa Aachen · 20:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/karaoke-3401/",
+   "quelle": "https://rausgegangen.de/events/karaoke-3401/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "salsa-sunday-2026-11-29",
+   "typ": "event",
+   "titel": "SALSA SUNDAY",
+   "text": "Party in Barbarossa Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.0925,
+   "lat": 50.7714,
+   "start": "2026-11-29",
+   "meta": "Barbarossa Aachen · 19:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/salsa-sunday-27/",
+   "quelle": "https://rausgegangen.de/events/salsa-sunday-27/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "fruehtanz-party-barbarossa-aachen-2026-12-04",
+   "typ": "event",
+   "titel": "Frühtanz Party - Barbarossa Aachen",
+   "text": "Party in Barbarossa, Beginn 19:00 Uhr.",
+   "lng": 6.0925,
+   "lat": 50.7714,
+   "start": "2026-12-04",
+   "meta": "Barbarossa · 19:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/fruhtanz-party-barbarossa-aachen-1/",
+   "quelle": "https://rausgegangen.de/events/fruhtanz-party-barbarossa-aachen-1/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "letzte-studiparty-des-jahres-barbarossa--2026-12-11",
+   "typ": "event",
+   "titel": "Letzte Studiparty des Jahres - Barbarossa | Fr, 11.12.",
+   "text": "Party in Barbarossa, Beginn 23:00 Uhr.",
+   "lng": 6.0925,
+   "lat": 50.7714,
+   "start": "2026-12-11",
+   "meta": "Barbarossa · 23:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/letzte-studiparty-des-jahres-barbarossa-fr-1112-0/",
+   "quelle": "https://rausgegangen.de/events/letzte-studiparty-des-jahres-barbarossa-fr-1112-0/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "am-lie-musical-basierend-auf-dem-film-di-2026-11-25",
+   "typ": "event",
+   "titel": "Amélie Musical basierend auf dem Film \"Die fabelhafte Welt der Amélie\"",
+   "text": "Bühne in Grenzlandtheater, Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-11-25",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/amelie-musical-basierend-auf-dem-film-die-fabelhafte-welt-de-3/",
+   "quelle": "https://rausgegangen.de/events/amelie-musical-basierend-auf-dem-film-die-fabelhafte-welt-de-3/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "biedermann-und-die-brandstifter-2026-11-27",
+   "typ": "event",
+   "titel": "Biedermann und die Brandstifter",
+   "text": "Bühne in Theater Aachen, Beginn 20:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-11-27",
+   "meta": "Theater Aachen · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/biedermann-und-die-brandstifter-192/",
+   "quelle": "https://rausgegangen.de/events/biedermann-und-die-brandstifter-192/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "tischlein-deck-dich-2026-12-04",
+   "typ": "event",
+   "titel": "Tischlein deck dich",
+   "text": "Bühne in Theater Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-04",
+   "meta": "Theater Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/tischlein-deck-dich-21/",
+   "quelle": "https://rausgegangen.de/events/tischlein-deck-dich-21/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "don-carlo-2026-12-11",
+   "typ": "event",
+   "titel": "Don Carlo",
+   "text": "Bühne in Theater Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-11",
+   "meta": "Theater Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/don-carlo-126/",
+   "quelle": "https://rausgegangen.de/events/don-carlo-126/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "lennard-rosar-schildmaid-2026-11-18",
+   "typ": "event",
+   "titel": "Lennard Rosar: Schildmaid",
+   "text": "Show in Franz Aachen, Beginn 20:00 Uhr.",
+   "lng": 6.0864597,
+   "lat": 50.7685241,
+   "start": "2026-11-18",
+   "meta": "Franz Aachen · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/lennard-rosar-schildmaid-20/",
+   "quelle": "https://rausgegangen.de/events/lennard-rosar-schildmaid-20/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "dead-or-alive-2027-03-16",
+   "typ": "event",
+   "titel": "Dead or Alive",
+   "text": "Lesung & Comedy in Grenzlandtheater, Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2027-03-16",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/dead-or-alive-19/",
+   "quelle": "https://rausgegangen.de/events/dead-or-alive-19/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "best-of-poetry-slam-2027-04-13",
+   "typ": "event",
+   "titel": "Best Of Poetry Slam",
+   "text": "Lesung & Comedy in Apollo Kino & Bar, Beginn 20:00 Uhr.",
+   "lng": 6.078955,
+   "lat": 50.7806829,
+   "start": "2027-04-13",
+   "meta": "Apollo Kino & Bar · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/best-of-poetry-slam-250/",
+   "quelle": "https://rausgegangen.de/events/best-of-poetry-slam-250/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "lennard-rosar-comedy-gegen-rechts-2026-11-18",
+   "typ": "event",
+   "titel": "Lennard Rosar - Comedy gegen Rechts",
+   "text": "Lesung & Comedy in Franz Aachen, Beginn 20:00 Uhr.",
+   "lng": 6.0864597,
+   "lat": 50.7685241,
+   "start": "2026-11-18",
+   "meta": "Franz Aachen · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/lennard-rosar-comedy-gegen-rechts-13/",
+   "quelle": "https://rausgegangen.de/events/lennard-rosar-comedy-gegen-rechts-13/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "klassikerperlen-2026-11-30",
+   "typ": "event",
+   "titel": "Klassikerperlen",
+   "text": "Film in Apollo Kino & Bar, Beginn 20:00 Uhr.",
+   "lng": 6.078955,
+   "lat": 50.7806829,
+   "start": "2026-11-30",
+   "meta": "Apollo Kino & Bar · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/klassikerperlen-47/",
+   "quelle": "https://rausgegangen.de/events/klassikerperlen-47/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "aachener-weihnachtsmarkt-2026-11-25",
+   "typ": "event",
+   "titel": "Aachener Weihnachtsmarkt",
+   "text": "Markt in Katschhof Aachen, Beginn 11:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-11-25",
+   "meta": "Katschhof Aachen · 11:00",
+   "tags": [
+    "markt",
+    "musik",
+    "fest"
+   ],
+   "link": "https://rausgegangen.de/events/aachener-weihnachtsmarkt-66/",
+   "quelle": "https://rausgegangen.de/events/aachener-weihnachtsmarkt-66/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "music-paint-benefiz-edition-klassik-sa-1-2026-12-12",
+   "typ": "event",
+   "titel": "Music & Paint Benefiz-Edition: Klassik • Sa 12.12.26 • 14-18 Uhr • Apollo Terrazza Aachen",
+   "text": "Aktiv & Kreativ in Apollo Aachen, Beginn 14:00 Uhr.",
+   "lng": 6.078955,
+   "lat": 50.7806829,
+   "start": "2026-12-12",
+   "meta": "Apollo Aachen · 14:00",
+   "tags": [
+    "familie",
+    "musik",
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/music-paint-benefiz-edition-klassik-sa-121226-14-18-uhr-apol-0/",
+   "quelle": "https://rausgegangen.de/events/music-paint-benefiz-edition-klassik-sa-121226-14-18-uhr-apol-0/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "music-paint-benefiz-edition-x-mas-sa-12--2026-12-12",
+   "typ": "event",
+   "titel": "Music & Paint Benefiz-Edition: X-MAS • Sa 12.12.26 • 18-21 Uhr • Apollo Terrazza Aachen",
+   "text": "Aktiv & Kreativ in Apollo Aachen, Beginn 18:00 Uhr.",
+   "lng": 6.078955,
+   "lat": 50.7806829,
+   "start": "2026-12-12",
+   "meta": "Apollo Aachen · 18:00",
+   "tags": [
+    "familie",
+    "musik",
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/music-paint-benefiz-edition-x-mas-sa-121226-18-21-uhr-apollo-0/",
+   "quelle": "https://rausgegangen.de/events/music-paint-benefiz-edition-x-mas-sa-121226-18-21-uhr-apollo-0/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "chopped-off-records-2027-01-23",
+   "typ": "event",
+   "titel": "Chopped Off Records",
+   "text": "Konzert im Musikbunker.",
+   "lng": 6.1035274,
+   "lat": 50.7672224,
+   "start": "2027-01-23",
+   "meta": "Musikbunker",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://musikbunkeraachen.bigcartel.com/product/chopped-off-records-23012027",
+   "quelle": "https://musikbunkeraachen.bigcartel.com/product/chopped-off-records-23012027",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "53-aachener-weihnachtsmarkt-2026-11-25",
+   "typ": "event",
+   "titel": "„53. Aachener Weihnachtsmarkt“.",
+   "text": "In Aachen, Innenstadtbereich. Beginn 11:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-11-25",
+   "meta": "Aachen, Innenstadtbereich · 11:00",
+   "tags": [
+    "kultur",
+    "musik",
+    "fest"
+   ],
+   "link": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-2/2026-11-25/",
+   "quelle": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-2/2026-11-25/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "altstadtfuehrung-2026-11-25",
+   "typ": "event",
+   "titel": "„Altstadtführung“.",
+   "text": "In Tourist Info, Elisenbrunnen. Beginn 14:00 Uhr.",
+   "lng": 6.0871,
+   "lat": 50.7747,
+   "start": "2026-11-25",
+   "meta": "Tourist Info, Elisenbrunnen · 14:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-11-25/",
+   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-11-25/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "romantischer-weihnachtsmarkt-auf-schloss-2026-11-25",
+   "typ": "event",
+   "titel": "Romantischer Weihnachtsmarkt auf Schloss Merode.",
+   "text": "In Schloss Merode. Beginn 15:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-11-25",
+   "ende": "2026-12-22",
+   "meta": "Schloss Merode · 15:00",
+   "tags": [
+    "kultur",
+    "musik",
+    "fest"
+   ],
+   "link": "https://aachen-kalender.de/event/romantischer-weihnachtsmarkt-auf-schloss-merode/",
+   "quelle": "https://aachen-kalender.de/event/romantischer-weihnachtsmarkt-auf-schloss-merode/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "entdeckerstunden-mit-denise-und-sabine-2026-11-25",
+   "typ": "event",
+   "titel": "Entdeckerstunden mit Denise und Sabine.",
+   "text": "In Mayersche Buchhandlung. Beginn 16:30 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2026-11-25",
+   "meta": "Mayersche Buchhandlung · 16:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-34/2026-11-25/",
+   "quelle": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-34/2026-11-25/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "werkstattfuehrung-2026-11-25",
+   "typ": "event",
+   "titel": "Werkstattführung.",
+   "text": "In Hofeinfahrt, Mörgensstr. /Ecke Hubertusstr.. Beginn 18:00 Uhr.",
+   "lng": 6.0847,
+   "lat": 50.775,
+   "start": "2026-11-25",
+   "meta": "Hofeinfahrt, Mörgensstr. /Ecke Hubertusstr. · 18:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/werkstattfuehrung-3/",
+   "quelle": "https://aachen-kalender.de/event/werkstattfuehrung-3/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "un-versehrte-koerper-2026-11-25",
+   "typ": "event",
+   "titel": "„Un/versehrte Körper“.",
+   "text": "In Café Vers. Beginn 19:00 Uhr.",
+   "lng": 6.0836,
+   "lat": 50.7789,
+   "start": "2026-11-25",
+   "meta": "Café Vers · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/un-versehrte-koerper/",
+   "quelle": "https://aachen-kalender.de/event/un-versehrte-koerper/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "am-lie-musical-von-daniel-mess-nathan-ty-2026-11-25",
+   "typ": "event",
+   "titel": "„Amélie“. Musical von Daniel Messé, Nathan Tysen und Craig Lucas.",
+   "text": "In Grenzlandtheater. Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-11-25",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/amelie-musical-von-daniel-messe-nathan-tysen-und-craig-lucas/2026-11-25/",
+   "quelle": "https://aachen-kalender.de/event/amelie-musical-von-daniel-messe-nathan-tysen-und-craig-lucas/2026-11-25/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "53-aachener-weihnachtsmarkt-2026-11-26",
+   "typ": "event",
+   "titel": "„53. Aachener Weihnachtsmarkt“.",
+   "text": "In Aachen, Innenstadtbereich. Beginn 11:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-11-26",
+   "meta": "Aachen, Innenstadtbereich · 11:00",
+   "tags": [
+    "kultur",
+    "musik",
+    "fest"
+   ],
+   "link": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-2/2026-11-26/",
+   "quelle": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-2/2026-11-26/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "altstadtfuehrung-2026-11-26",
+   "typ": "event",
+   "titel": "„Altstadtführung“.",
+   "text": "In Tourist Info, Elisenbrunnen. Beginn 14:00 Uhr.",
+   "lng": 6.0871,
+   "lat": 50.7747,
+   "start": "2026-11-26",
+   "meta": "Tourist Info, Elisenbrunnen · 14:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-11-26/",
+   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-11-26/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "sah-karrieremarkt-pflege-2026-11-26",
+   "typ": "event",
+   "titel": "SAH. „Karrieremarkt Pflege“.",
+   "text": "In St. Antonius Hospital. Beginn 14:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-11-26",
+   "meta": "St. Antonius Hospital · 14:00",
+   "tags": [
+    "kultur",
+    "musik",
+    "fest"
+   ],
+   "link": "https://aachen-kalender.de/event/sah-karrieremarkt-pflege/",
+   "quelle": "https://aachen-kalender.de/event/sah-karrieremarkt-pflege/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "suermondt-kunst-treff-die-heiligen-drei--2026-11-26",
+   "typ": "event",
+   "titel": "Suermondt-Kunst-Treff. „Die Heiligen Drei Könige“.",
+   "text": "In Suermondt-Ludwig-Museum. Beginn 14:30 Uhr.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2026-11-26",
+   "meta": "Suermondt-Ludwig-Museum · 14:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/suermondt-kunst-treff-die-heiligen-drei-koenige/",
+   "quelle": "https://aachen-kalender.de/event/suermondt-kunst-treff-die-heiligen-drei-koenige/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "weihnachtsmarkt-in-alsdorf-2026-11-26",
+   "typ": "event",
+   "titel": "Weihnachtsmarkt in Alsdorf",
+   "text": "In Burg Alsdorf. Beginn 16:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-11-26",
+   "meta": "Burg Alsdorf · 16:00",
+   "tags": [
+    "kultur",
+    "musik",
+    "fest"
+   ],
+   "link": "https://aachen-kalender.de/event/weihnachtsmarkt-in-alsdorf-3/",
+   "quelle": "https://aachen-kalender.de/event/weihnachtsmarkt-in-alsdorf-3/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "entdeckerstunden-mit-denise-und-sabine-2026-11-26",
+   "typ": "event",
+   "titel": "Entdeckerstunden mit Denise und Sabine.",
+   "text": "In Mayersche Buchhandlung. Beginn 16:30 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2026-11-26",
+   "meta": "Mayersche Buchhandlung · 16:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-33/2026-11-26/",
+   "quelle": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-33/2026-11-26/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "vhs-aachen-cinevhs-club-shiva-baby-film-2026-11-26",
+   "typ": "event",
+   "titel": "vhs Aachen. CINEvhs Club. „Shiva Baby“. Film.",
+   "text": "In Apollo. Beginn 18:00 Uhr.",
+   "lng": 6.078955,
+   "lat": 50.7806829,
+   "start": "2026-11-26",
+   "meta": "Apollo · 18:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/vhs-aachen-cinevhs-club-shiva-baby-film/",
+   "quelle": "https://aachen-kalender.de/event/vhs-aachen-cinevhs-club-shiva-baby-film/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "kinderfuehrung-an-der-sternwarte-oeffent-2026-11-26",
+   "typ": "event",
+   "titel": "„Kinderführung an der Sternwarte“. Öffentliche Himmelsbeobachtung für Kids 6-12 Jahre.",
+   "text": "In Sternwarte. Beginn 18:00 Uhr.",
+   "lng": 6.0702,
+   "lat": 50.7587,
+   "start": "2026-11-26",
+   "meta": "Sternwarte · 18:00",
+   "tags": [
+    "kultur",
+    "familie",
+    "natur"
+   ],
+   "link": "https://aachen-kalender.de/event/kinderfuehrung-an-der-sternwarte-oeffentliche-himmelsbeobachtung-fuer-kids-6-12-jahre/",
+   "quelle": "https://aachen-kalender.de/event/kinderfuehrung-an-der-sternwarte-oeffentliche-himmelsbeobachtung-fuer-kids-6-12-jahre/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "andreas-schaub-stadtarchaeologie-aachen--2026-11-26",
+   "typ": "event",
+   "titel": "Andreas Schaub. „Stadtarchäologie Aachen Aachen zwischen Römerzeit und Mittelalter: Neue a",
+   "text": "In Centre Charlemagne. Beginn 19:30 Uhr.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2026-11-26",
+   "meta": "Centre Charlemagne · 19:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/andreas-schaub-stadtarchaeologie-aachen-aachen-zwischen-roemerzeit-und-mittelalter-neue-archaeologische-erkenntnisse-2016-2026/",
+   "quelle": "https://aachen-kalender.de/event/andreas-schaub-stadtarchaeologie-aachen-aachen-zwischen-roemerzeit-und-mittelalter-neue-archaeologische-erkenntnisse-2016-2026/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "lucy-4-6-milliarden-jahre-stueck-von-gwe-2026-11-26",
+   "typ": "event",
+   "titel": "„Lucy (4,6 Milliarden Jahre)“. Stück von Gwendoline Soublin.",
+   "text": "In Theater Aachen. Beginn 20:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-11-26",
+   "meta": "Theater Aachen · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/lucy-46-milliarden-jahre-stueck-von-gwendoline-soublin-2/2026-11-26/",
+   "quelle": "https://aachen-kalender.de/event/lucy-46-milliarden-jahre-stueck-von-gwendoline-soublin-2/2026-11-26/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "am-lie-musical-von-daniel-mess-nathan-ty-2026-11-26",
+   "typ": "event",
+   "titel": "„Amélie“. Musical von Daniel Messé, Nathan Tysen und Craig Lucas.",
+   "text": "In Grenzlandtheater. Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-11-26",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/amelie-musical-von-daniel-messe-nathan-tysen-und-craig-lucas/2026-11-26/",
+   "quelle": "https://aachen-kalender.de/event/amelie-musical-von-daniel-messe-nathan-tysen-und-craig-lucas/2026-11-26/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "sync-synthesizer-jam-2027-01-06",
+   "typ": "event",
+   "titel": "[SYNC] Synthesizer Jam",
+   "text": "In Raststätte. Beginn 19:00 Uhr.",
+   "lng": 6.0939733,
+   "lat": 50.77161,
+   "start": "2027-01-06",
+   "meta": "Raststätte · 19:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://raststaette.org/termine/sync-synthesizer-jam-48-2/2027-01-06/",
+   "quelle": "https://raststaette.org/termine/sync-synthesizer-jam-48-2/2027-01-06/",
+   "hinzu": "2026-11-25"
+  },
+  {
+   "id": "satznachvorn-poetry-slam-2027-01-08",
+   "typ": "event",
+   "titel": "satznachvorn | Poetry Slam",
+   "text": "In Raststätte. Beginn 20:00 Uhr.",
+   "lng": 6.0939733,
+   "lat": 50.77161,
+   "start": "2027-01-08",
+   "meta": "Raststätte · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://raststaette.org/termine/satznachvorn-poetry-slam-5/",
+   "quelle": "https://raststaette.org/termine/satznachvorn-poetry-slam-5/",
+   "hinzu": "2026-11-25"
   }
  ]
 }
