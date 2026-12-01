@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-01",
+ "stand": "2026-12-01",
  "hinweis": "Ortsinformationen, einmal recherchiert statt bei jedem Aufruf abgefragt — so entsteht beim Betrachten der Karte keine Verbindung zu fremden Servern. Zuordnung ueber Koordinaten-Naehe (bis 150 m), gilt daher auch fuer neue Veranstaltungen am selben Ort. Erneuern: node scripts/orte-aktualisieren.mjs",
  "quellen": {
   "haltestellen_und_orte": "OpenStreetMap-Mitwirkende, ODbL 1.0 — https://www.openstreetmap.org/copyright",
@@ -20,6 +20,31 @@
      "36"
     ]
    }
+  },
+  {
+   "lat": 50.78068,
+   "lng": 6.07895,
+   "name": "90er Party",
+   "halt": {
+    "name": "Ponttor",
+    "m": 69,
+    "linien": [
+     "1",
+     "3",
+     "7",
+     "13",
+     "16",
+     "17",
+     "27",
+     "30",
+     "33",
+     "37",
+     "41",
+     "44"
+    ]
+   },
+   "rolli": "no",
+   "web": "https://www.apollo-aachen.de/"
   },
   {
    "lat": 50.7788,
@@ -71,12 +96,12 @@
    "web": "https://rathaus-aachen.de/en/"
   },
   {
-   "lat": 50.793,
-   "lng": 6.0955,
-   "name": "Alemannia – SC Verl",
+   "lat": 50.7928,
+   "lng": 6.0958,
+   "name": "Alemannia – Jahn Regensburg",
    "halt": {
     "name": "Sportpark Soers",
-    "m": 211,
+    "m": 183,
     "linien": [
      "30",
      "51",
@@ -123,55 +148,6 @@
    }
   },
   {
-   "lat": 50.777,
-   "lng": 6.08888,
-   "name": "Alles Anders — Das Musical",
-   "halt": {
-    "name": "Aachen Bushof",
-    "m": 30,
-    "linien": [
-     "1",
-     "2",
-     "4",
-     "5",
-     "7",
-     "11",
-     "12",
-     "14",
-     "15",
-     "16",
-     "17",
-     "21"
-    ]
-   },
-   "rolli": "no"
-  },
-  {
-   "lat": 50.78068,
-   "lng": 6.07895,
-   "name": "Attitude by Ice Kareem",
-   "halt": {
-    "name": "Ponttor",
-    "m": 69,
-    "linien": [
-     "1",
-     "3",
-     "7",
-     "13",
-     "16",
-     "17",
-     "27",
-     "30",
-     "33",
-     "37",
-     "41",
-     "44"
-    ]
-   },
-   "rolli": "no",
-   "web": "https://www.apollo-aachen.de/"
-  },
-  {
    "lat": 50.76838,
    "lng": 6.09286,
    "name": "AZ Plenum",
@@ -193,6 +169,32 @@
      "37"
     ]
    }
+  },
+  {
+   "lat": 50.7752,
+   "lng": 6.0857,
+   "name": "Best of Oasis beim Weihnachtsdorf",
+   "halt": {
+    "name": "Elisenbrunnen",
+    "m": 158,
+    "linien": [
+     "2",
+     "5",
+     "7",
+     "11",
+     "12",
+     "14",
+     "15",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25"
+    ]
+   },
+   "rolli": "limited",
+   "zeiten": "Su-Th 10:00-02:00, Fr,Sa 10:00-03:00",
+   "web": "https://www.domkeller.de/"
   },
   {
    "lat": 50.76346,
@@ -399,6 +401,29 @@
    }
   },
   {
+   "lat": 50.76858,
+   "lng": 6.08114,
+   "name": "Die Nichten des Alls rocken im Schlüsselloch",
+   "halt": {
+    "name": "Misereor",
+    "m": 123,
+    "linien": [
+     "2",
+     "3",
+     "11",
+     "13",
+     "14",
+     "21",
+     "31",
+     "43",
+     "51",
+     "53",
+     "N 5",
+     "N 60"
+    ]
+   }
+  },
+  {
    "lat": 50.769,
    "lng": 6.098,
    "name": "Diver & Friends Festival – Open Birthday Bash",
@@ -418,20 +443,6 @@
      "34",
      "36",
      "37"
-    ]
-   }
-  },
-  {
-   "lat": 50.7827,
-   "lng": 6.0951,
-   "name": "Dixie Krekkers — Jazz-Frühschoppen",
-   "halt": {
-    "name": "Ungarnplatz (Carolus Thermen)",
-    "m": 226,
-    "linien": [
-     "34",
-     "N 3",
-     "N 6"
     ]
    }
   },
@@ -528,37 +539,6 @@
     ]
    },
    "rolli": "yes"
-  },
-  {
-   "lat": 50.7752,
-   "lng": 6.0857,
-   "name": "Elisengarten",
-   "halt": {
-    "name": "Elisenbrunnen",
-    "m": 158,
-    "linien": [
-     "2",
-     "5",
-     "7",
-     "11",
-     "12",
-     "14",
-     "15",
-     "21",
-     "22",
-     "23",
-     "24",
-     "25"
-    ]
-   },
-   "rolli": "limited",
-   "zeiten": "Su-Th 10:00-02:00, Fr,Sa 10:00-03:00",
-   "web": "https://www.domkeller.de/",
-   "wiki": {
-    "titel": "Elisengarten",
-    "text": "Der Elisengarten ist eine kleine Parkanlage in der Innenstadt von Aachen an der rückwärtigen Seite des Elisenbrunnens.",
-    "url": "https://de.wikipedia.org/wiki/Elisengarten"
-   }
   },
   {
    "lat": 50.76542,
@@ -910,18 +890,6 @@
    }
   },
   {
-   "lat": 50.7768,
-   "lng": 6.079,
-   "name": "H2O (Punkrock-Festival)",
-   "halt": {
-    "name": "Kármán-Auditorium",
-    "m": 86,
-    "linien": [
-     "4"
-    ]
-   }
-  },
-  {
    "lat": 51.03889,
    "lng": 5.91108,
    "name": "Heidelbeeren selbst pflücken: Juppis Hof",
@@ -930,6 +898,22 @@
     "m": 154,
     "linien": [
      "438"
+    ]
+   }
+  },
+  {
+   "lat": 50.76722,
+   "lng": 6.10353,
+   "name": "Hermetic Delight & FELT",
+   "halt": {
+    "name": "Schlossstraße",
+    "m": 291,
+    "linien": [
+     "7",
+     "27",
+     "33",
+     "37",
+     "N 5"
     ]
    }
   },
@@ -977,6 +961,19 @@
    }
   },
   {
+   "lat": 50.783,
+   "lng": 6.093,
+   "name": "JEAN-MICHEL JARRE",
+   "halt": {
+    "name": "Bastei",
+    "m": 265,
+    "linien": [
+     "30",
+     "54"
+    ]
+   }
+  },
+  {
    "lat": 50.7975,
    "lng": 6.076,
    "name": "Jeck im Sunnesching — Festival",
@@ -1003,6 +1000,30 @@
      "N 5"
     ]
    }
+  },
+  {
+   "lat": 50.777,
+   "lng": 6.08888,
+   "name": "Kaffeehaus der Eitelkeiten — Trio La Colombe",
+   "halt": {
+    "name": "Aachen Bushof",
+    "m": 30,
+    "linien": [
+     "1",
+     "2",
+     "4",
+     "5",
+     "7",
+     "11",
+     "12",
+     "14",
+     "15",
+     "16",
+     "17",
+     "21"
+    ]
+   },
+   "rolli": "no"
   },
   {
    "lat": 50.755,
@@ -1135,7 +1156,7 @@
     ]
    },
    "rolli": "yes",
-   "zeiten": "Tu-We 12:00-18:00; Th 12:00-22:00; Fr 12:00-18:00; Sa, Su, PH 11:00-18:00",
+   "zeiten": "Mo off; Tu-We 13:00-17:00; Th 10:00-20:00; Fr-Su,PH 10:00-17:00",
    "web": "https://www.ludwigforum.de/",
    "wiki": {
     "titel": "Ludwig Forum für Internationale Kunst",
@@ -1201,28 +1222,6 @@
     "m": 95,
     "linien": [
      "7"
-    ]
-   }
-  },
-  {
-   "lat": 50.7965,
-   "lng": 6.127,
-   "name": "Melan Trödelmarkt (Porta)*",
-   "halt": {
-    "name": "Haaren Markt",
-    "m": 176,
-    "linien": [
-     "1",
-     "11",
-     "21",
-     "31",
-     "41",
-     "52",
-     "N 3",
-     "N 6",
-     "N 9",
-     "OL 1",
-     "SB 71"
     ]
    }
   },
@@ -1376,24 +1375,6 @@
    }
   },
   {
-   "lat": 50.7822,
-   "lng": 6.07,
-   "name": "Öcher Sommerbend",
-   "halt": {
-    "name": "Bendplatz",
-    "m": 131,
-    "linien": [
-     "7",
-     "17",
-     "27",
-     "37",
-     "47",
-     "N 2",
-     "X 47"
-    ]
-   }
-  },
-  {
    "lat": 50.78153,
    "lng": 6.07833,
    "name": "Ponttor",
@@ -1416,6 +1397,20 @@
     ]
    },
    "rolli": "yes"
+  },
+  {
+   "lat": 50.76652,
+   "lng": 6.08108,
+   "name": "PRISM — Colours of House",
+   "halt": {
+    "name": "Reumontstraße",
+    "m": 77,
+    "linien": [
+     "2",
+     "43",
+     "53"
+    ]
+   }
   },
   {
    "lat": 50.7789,
@@ -1441,53 +1436,9 @@
    }
   },
   {
-   "lat": 50.76652,
-   "lng": 6.08108,
-   "name": "Queerbeats — dancing on rainbows",
-   "halt": {
-    "name": "Reumontstraße",
-    "m": 77,
-    "linien": [
-     "2",
-     "43",
-     "53"
-    ]
-   }
-  },
-  {
-   "lat": 50.7972,
-   "lng": 6.0925,
-   "name": "Reit-WM: FEI World Championships",
-   "halt": {
-    "name": "Eulersweg",
-    "m": 453,
-    "linien": [
-     "34",
-     "70",
-     "N 3",
-     "N 6"
-    ]
-   }
-  },
-  {
-   "lat": 50.7963,
-   "lng": 6.0942,
-   "name": "Reit-WM: Tag der offenen Tür",
-   "halt": {
-    "name": "Eulersweg",
-    "m": 425,
-    "linien": [
-     "34",
-     "70",
-     "N 3",
-     "N 6"
-    ]
-   }
-  },
-  {
    "lat": 50.775,
    "lng": 6.0847,
-   "name": "Renaud Marquart Trio — Chansons",
+   "name": "Randale (Rockmusik für Kinder)",
    "halt": {
     "name": "Elisenbrunnen",
     "m": 208,
@@ -1508,19 +1459,6 @@
    },
    "rolli": "limited",
    "web": "https://www.aachendom.de/"
-  },
-  {
-   "lat": 50.783,
-   "lng": 6.093,
-   "name": "Ricarda Schumann Barockensemble",
-   "halt": {
-    "name": "Bastei",
-    "m": 265,
-    "linien": [
-     "30",
-     "54"
-    ]
-   }
   },
   {
    "lat": 50.777,
@@ -1563,34 +1501,6 @@
    "web": "https://rathaus-aachen.de/en/"
   },
   {
-   "lat": 50.76722,
-   "lng": 6.10353,
-   "name": "Soen",
-   "halt": {
-    "name": "Schlossstraße",
-    "m": 291,
-    "linien": [
-     "7",
-     "27",
-     "33",
-     "37",
-     "N 5"
-    ]
-   }
-  },
-  {
-   "lat": 50.7768,
-   "lng": 6.082,
-   "name": "SommerOrgelKonzert: Nils Hellemans",
-   "halt": {
-    "name": "Kármán-Auditorium",
-    "m": 113,
-    "linien": [
-     "4"
-    ]
-   }
-  },
-  {
    "lat": 50.783,
    "lng": 6.0971,
    "name": "Stadtgarten / Kurpark",
@@ -1631,22 +1541,6 @@
      "37",
      "54",
      "N 1"
-    ]
-   }
-  },
-  {
-   "lat": 50.7695,
-   "lng": 6.103,
-   "name": "The Dreadnoughts (Konzert)",
-   "halt": {
-    "name": "Schlossstraße",
-    "m": 135,
-    "linien": [
-     "7",
-     "27",
-     "33",
-     "37",
-     "N 5"
     ]
    }
   },
@@ -1732,32 +1626,8 @@
      "25"
     ]
    },
-   "rolli": "yes",
-   "zeiten": "We-Sa 15:00-18:00",
-   "web": "https://kulturwerk-aachen.de"
-  },
-  {
-   "lat": 50.76858,
-   "lng": 6.08114,
-   "name": "Tres Hombres R&B",
-   "halt": {
-    "name": "Misereor",
-    "m": 123,
-    "linien": [
-     "2",
-     "3",
-     "11",
-     "13",
-     "14",
-     "21",
-     "31",
-     "43",
-     "51",
-     "53",
-     "N 5",
-     "N 60"
-    ]
-   }
+   "rolli": "no",
+   "web": "https://kulturwerk-aachen.de/"
   },
   {
    "lat": 50.7908,
@@ -1778,6 +1648,18 @@
    "halt": {
     "name": "Kármán-Auditorium",
     "m": 139,
+    "linien": [
+     "4"
+    ]
+   }
+  },
+  {
+   "lat": 50.7768,
+   "lng": 6.082,
+   "name": "Viertes Orgelcafé.",
+   "halt": {
+    "name": "Kármán-Auditorium",
+    "m": 113,
     "linien": [
      "4"
     ]
