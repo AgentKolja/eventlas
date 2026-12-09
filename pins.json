@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-09",
  "hinweis": "Schema: typ event|angebot|hilfe|spot · tags[] · quelle (Beleg-URL) · link (CTA) · hot (beliebt) · hinzu (Aufnahmedatum) · saison {von,bis als MM-TT, jaehrlich wiederkehrend} · fest:true = wird vom Auto-Update nie geloescht.",
  "pins": [
   {
@@ -848,22 +848,6 @@
    "fest": true
   },
   {
-   "id": "uwaga-frankenberg",
-   "typ": "event",
-   "titel": "UWAGA! Open-Air an der Burg Frankenberg",
-   "text": "Das Crossover-Quartett erzählt in 90 Minuten die komplette Musikgeschichte — von Renaissance über Barock und Jazz bis Pop. Open-Air im Burghof.",
-   "lng": 6.1061,
-   "lat": 50.7692,
-   "start": "2026-09-06",
-   "meta": "Burg Frankenberg · 19:30",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "quelle": "https://www.regioactive.de/location/aachen/burg-frankenberg-frankenbuerger-e-v-pNzvsvJMWn",
-   "hinzu": "2026-08-08"
-  },
-  {
    "id": "alemannia-jahn",
    "typ": "event",
    "titel": "Alemannia – Jahn Regensburg",
@@ -1051,86 +1035,6 @@
     "markt"
    ],
    "quelle": "https://www.melan.de/fuer-alle/standorte/details/~/Aachen-Altstadt-1o/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "franz-fiesta-latina",
-   "typ": "event",
-   "titel": "Fiesta Latina mit gratis Bachata-Kurs",
-   "text": "Latin-Party mit DJ Senci, vorab kostenloser Bachata-Tanzkurs. Ab 20 Uhr.",
-   "lng": 6.0864597,
-   "lat": 50.7685241,
-   "start": "2026-09-04",
-   "meta": "FRANZ · 20 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://aachen-franz.de/programm/",
-   "quelle": "https://aachen-franz.de/programm/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "franz-urban-grooves",
-   "typ": "event",
-   "titel": "Urban Grooves — DJ Royale & VJ Peter K.",
-   "text": "Clubabend mit Big Beats und Live-Visuals im FRANZ. Ab 21 Uhr.",
-   "lng": 6.0864597,
-   "lat": 50.7685241,
-   "start": "2026-09-05",
-   "meta": "FRANZ · 21 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/urban-grooves-dj-royale-vj-peter-k-mit-big-beats-und-visuell-0/",
-   "quelle": "https://rausgegangen.de/events/urban-grooves-dj-royale-vj-peter-k-mit-big-beats-und-visuell-0/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "klangbruecke-witzel",
-   "typ": "event",
-   "titel": "Reiner Witzel Group feat. Joyce Nuhill",
-   "text": "Jazzkonzert in der Klangbrücke. Beginn 20 Uhr.",
-   "lng": 6.0888792,
-   "lat": 50.7769983,
-   "start": "2026-09-05",
-   "meta": "Klangbrücke · 20 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/reiner-witzel-group-feat-joyce-nuhill-2/",
-   "quelle": "https://rausgegangen.de/events/reiner-witzel-group-feat-joyce-nuhill-2/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "klangbruecke-weltklassik-sep",
-   "typ": "event",
-   "titel": "Weltklassik am Klavier — Zauberflöte und Faustwalzer",
-   "text": "Klavierkonzert aus der Reihe Weltklassik am Klavier. Beginn 17 Uhr.",
-   "lng": 6.0888792,
-   "lat": 50.7769983,
-   "start": "2026-09-06",
-   "meta": "Klangbrücke · 17 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://altes-kurhaus-aachen.de/spielplan/",
-   "quelle": "https://altes-kurhaus-aachen.de/spielplan/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "franz-schmickler",
-   "typ": "event",
-   "titel": "Wilfried Schmickler — Der tuts noch",
-   "text": "Neues Solo-Programm des Kabarettisten im FRANZ. Beginn 20 Uhr.",
-   "lng": 6.0864597,
-   "lat": 50.7685241,
-   "start": "2026-09-08",
-   "meta": "FRANZ · 20 Uhr",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-franz.de/programm/",
-   "quelle": "https://aachen-franz.de/programm/",
    "hinzu": "2026-08-08"
   },
   {
@@ -1552,82 +1456,6 @@
    "hinzu": "2026-08-08"
   },
   {
-   "id": "stunk-unplugged-tour-2026-2026-09-04",
-   "typ": "event",
-   "titel": "Stunk Unplugged – Tour 2026",
-   "text": "Zwölf Mitglieder der Kölner Stunksitzung bringen als Ensemble Kabarett-Highlights und Lieder aus über 40 Jahren Stunksitzung auf die Bühne. Live-Musik begleitet das größte Kabarett-Ensemble der Republik.",
-   "lng": 6.114,
-   "lat": 50.762,
-   "start": "2026-09-04",
-   "meta": "Saalbau Rothe Erde · 20:00 Uhr",
-   "tags": [
-    "kultur"
-   ],
-   "quelle": "https://www.eventim-light.com/de/a/5c83adcca8e5b800017cbee5/e/687e35286ce16d78e40b1881",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "nils-kercher-trio-mit-barou-kouyat-kira--2026-09-05",
-   "typ": "event",
-   "titel": "Nils Kercher Trio mit Barou Kouyaté & Kira Kaipainen",
-   "text": "Weltmusik-Trio mit Nils Kercher, dem malischen Gast-Musiker Barou Kouyaté und Kira Kaipainen auf dem Erlebnishof 4 Linden im Aachener Norden.",
-   "lng": 6.061,
-   "lat": 50.807,
-   "start": "2026-09-05",
-   "meta": "4 Linden Aachen · 18:00 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "quelle": "https://nilskercher.com/konzerte.html",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "europamarkt-aachen-handwerk-und-design-2026-09-05",
-   "typ": "event",
-   "titel": "Europamarkt Aachen – Handwerk und Design",
-   "text": "Rund 300 Kunsthandwerker:innen aus ganz Europa zeigen auf sieben Plätzen rund um Dom und Rathaus hochwertiges Design; der Eintritt ist frei.",
-   "lng": 6.0839,
-   "lat": 50.7753,
-   "start": "2026-09-05",
-   "ende": "2026-09-06",
-   "meta": "Innenstadt rund um Dom & Rathaus · Sa 10-19, So 11-18 Uhr · ",
-   "tags": [
-    "markt"
-   ],
-   "quelle": "https://www.hwk-aachen.de/artikel/europamarkt-aachen-2026-33,0,2791.html",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "kindersachenflohmarkt-kita-rappelkiste-2026-09-05",
-   "typ": "event",
-   "titel": "Kindersachenflohmarkt Kita Rappelkiste",
-   "text": "Der beliebte Kindersachen-Flohmarkt der Kita Rappelkiste öffnet wieder seine Türen für gebrauchte Kindersachen und Spielzeug.",
-   "lng": 6.083,
-   "lat": 50.87,
-   "start": "2026-09-05",
-   "meta": "Kita Rappelkiste, In d. Linen, Herzogenrath · vormittags",
-   "tags": [
-    "familie"
-   ],
-   "quelle": "https://aachenerkinder.de/veranstaltungen/kategorie/flohmarkt/",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "kukuk-flohmarkt-2026-09-06",
-   "typ": "event",
-   "titel": "KuKuK-Flohmarkt",
-   "text": "Rund um das ehemalige Zollhaus KuKuK werden alte Möbel, Bücher, Kleidung und weitere Schätze angeboten – mitmachen kann jede:r.",
-   "lng": 6.169,
-   "lat": 50.696,
-   "start": "2026-09-06",
-   "meta": "KuKuK, Eupener Straße 420 · 9-16 Uhr",
-   "tags": [
-    "markt"
-   ],
-   "quelle": "https://kingkalli.de/veranstaltungsort/kukuk-kunst-kultur-koepfchen/",
-   "hinzu": "2026-08-16"
-  },
-  {
    "id": "william-wahl-wahlweise-2026-09-10",
    "typ": "event",
    "titel": "William Wahl – wahlweise",
@@ -1823,22 +1651,6 @@
    "hinzu": "2026-08-17"
   },
   {
-   "id": "kindersachenflohmarkt-bleiberger-fabrik-2026-09-05",
-   "typ": "event",
-   "titel": "Kindersachenflohmarkt Bleiberger Fabrik",
-   "text": "Kindersachen können mitgebracht und gegen andere gut erhaltene Stücke getauscht werden. Ein nachhaltiges Angebot für Familien in der Bleiberger Fabrik.",
-   "lng": 6.135,
-   "lat": 50.755,
-   "start": "2026-09-05",
-   "meta": "Bleiberger Fabrik · 10:00–14:30 Uhr",
-   "tags": [
-    "familie",
-    "markt"
-   ],
-   "quelle": "https://kingkalli.de/flohmarkt/",
-   "hinzu": "2026-08-17"
-  },
-  {
    "id": "buecherbasar-der-stadtbibliothek",
    "typ": "event",
    "titel": "Bücherbasar der Stadtbibliothek",
@@ -1851,21 +1663,6 @@
     "markt"
    ],
    "quelle": "https://www.klenkes.de/markt-und-messe/markt/event/5f1859a13d65a16a75459018.637cd5b418876943567519d3.buecherbasar",
-   "hinzu": "2026-08-17"
-  },
-  {
-   "id": "satznachvorn-poetry-slam-2026-09-04",
-   "typ": "event",
-   "titel": "satznachvorn Poetry Slam",
-   "text": "Deutschlands westlichster Poetry Slam findet seit über 25 Jahren monatlich in der Raststätte statt. Slam-Poet:innen aus ganz Deutschland treten gegeneinander an, das Publikum entscheidet.",
-   "lng": 6.077,
-   "lat": 50.777,
-   "start": "2026-09-04",
-   "meta": "Raststätte Aachen · 19:00 Uhr",
-   "tags": [
-    "kultur"
-   ],
-   "quelle": "https://rausgegangen.de/en/events/satznachvorn-poetry-slam-16/",
    "hinzu": "2026-08-17"
   },
   {
@@ -18569,6 +18366,1352 @@
    "link": "https://ludwigforum.de/event/wintergluehen-weihnachtsmarkt-im-innenhof/",
    "quelle": "https://ludwigforum.de/event/wintergluehen-weihnachtsmarkt-im-innenhof/",
    "hinzu": "2026-12-03"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-farbenklecks-und-bluetenpracht-2026-01-02",
+   "typ": "event",
+   "titel": "Farbenklecks und Blütenpracht",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2026-01-02",
+   "ende": "2027-01-02",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/farbenklecks-und-bluetenpracht/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/farbenklecks-und-bluetenpracht/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-mode-design-frueher-und-heute-2026-01-05",
+   "typ": "event",
+   "titel": "Mode-Design früher und heute",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2026-01-05",
+   "ende": "2027-01-05",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/mode-design-frueher-und-heute-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/mode-design-frueher-und-heute-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-couven-museum-auf-entdeckungstour-ins-neue-jahr-2027-01-01",
+   "typ": "event",
+   "titel": "Auf Entdeckungstour ins neue Jahr!",
+   "text": "Aktionstag.",
+   "lng": 6.0849,
+   "lat": 50.7761,
+   "start": "2027-01-01",
+   "meta": "Couven Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://couven-museum.de/event/auf-entdeckungstour-ins-neue-jahr/",
+   "quelle": "https://couven-museum.de/event/auf-entdeckungstour-ins-neue-jahr/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-willkommen-im-neuen-jahr-2027-01-01",
+   "typ": "event",
+   "titel": "Willkommen im neuen Jahr!",
+   "text": "Aktionstag.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-01",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/willkommen-im-neuen-jahr/",
+   "quelle": "https://centre-charlemagne.eu/termin/willkommen-im-neuen-jahr/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-aachen-in-der-franzosenzeit-2027-01-02",
+   "typ": "event",
+   "titel": "Aachen in der Franzosenzeit",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-02",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/aachen-in-der-franzosenzeit-12/",
+   "quelle": "https://centre-charlemagne.eu/termin/aachen-in-der-franzosenzeit-12/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-das-grashaus-im-wandel-der-zeiten-2027-01-02",
+   "typ": "event",
+   "titel": "Das Grashaus – Im Wandel der Zeiten",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-02",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/das-grashaus-im-wandel-der-zeiten-18/",
+   "quelle": "https://centre-charlemagne.eu/termin/das-grashaus-im-wandel-der-zeiten-18/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-fuehrung-zollmuseum-2027-01-03",
+   "typ": "event",
+   "titel": "Führung Zollmuseum",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-03",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/fuehrung-zollmuseum-18/",
+   "quelle": "https://centre-charlemagne.eu/termin/fuehrung-zollmuseum-18/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-couven-museum-omas-vorratsschrank-kueche-und-haushalt--2027-01-03",
+   "typ": "event",
+   "titel": "Omas Vorratsschrank: Küche und Haushalt im 18. und 19. Jahrhundert",
+   "text": "Führung.",
+   "lng": 6.0849,
+   "lat": 50.7761,
+   "start": "2027-01-03",
+   "meta": "Couven Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://couven-museum.de/event/omas-vorratsschrank-kueche-und-haushalt-im-18-und-19-jahrhundert/",
+   "quelle": "https://couven-museum.de/event/omas-vorratsschrank-kueche-und-haushalt-im-18-und-19-jahrhundert/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-der-wolkenhimmel-und-seine-stimmungen-in-2027-01-03",
+   "typ": "event",
+   "titel": "Der Wolkenhimmel und seine Stimmungen in der niederländischen Malerei",
+   "text": "Führung.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-03",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/der-wolkenhimmel-und-seine-stimmungen-in-der-niederlaendischen-malerei-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/der-wolkenhimmel-und-seine-stimmungen-in-der-niederlaendischen-malerei-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-die-wirkung-von-bildwerken-auf-politik-u-2027-01-03",
+   "typ": "event",
+   "titel": "Die Wirkung von Bildwerken auf Politik und Kultur",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-03",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/die-wirkung-von-bildwerken-auf-politik-und-kultur-7/",
+   "quelle": "https://centre-charlemagne.eu/termin/die-wirkung-von-bildwerken-auf-politik-und-kultur-7/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-2-5-km-industriegeschiche-die-juelicher--2027-01-03",
+   "typ": "event",
+   "titel": "2,5 km Industriegeschiche. Die Jülicher Straße",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-03",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-01-03/",
+   "quelle": "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-01-03/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-bei-naeherer-betrachtung-2027-01-05",
+   "typ": "event",
+   "titel": "Bei näherer Betrachtung",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-05",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/bei-naeherer-betrachtung/2027-01-05/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/bei-naeherer-betrachtung/2027-01-05/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-mittelalter-gefaltet-2027-01-06",
+   "typ": "event",
+   "titel": "Mittelalter gefaltet!",
+   "text": "Workshop.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-06",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/mittelalter-gefaltet/",
+   "quelle": "https://centre-charlemagne.eu/termin/mittelalter-gefaltet/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-familienangebot-mit-baby-ins-museum-2027-01-06",
+   "typ": "event",
+   "titel": "Familienangebot: Mit Baby ins Museum",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-06",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/familienangebot-mit-baby-ins-museum-8/",
+   "quelle": "https://centre-charlemagne.eu/termin/familienangebot-mit-baby-ins-museum-8/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-couven-museum-tinte-trifft-tusche-tintenfaesser-und-tu-2027-01-06",
+   "typ": "event",
+   "titel": "Tinte trifft Tusche. Tintenfässer und Tuschezeichnungen",
+   "text": "Führung.",
+   "lng": 6.0849,
+   "lat": 50.7761,
+   "start": "2027-01-06",
+   "meta": "Couven Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://couven-museum.de/event/tinte-trifft-tusche-tintenfaesser-und-tuschezeichnungen-9/",
+   "quelle": "https://couven-museum.de/event/tinte-trifft-tusche-tintenfaesser-und-tuschezeichnungen-9/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-zeitungsmuseum-erzaehlcaf-fuer-senior-innen-sprache-im--2027-01-08",
+   "typ": "event",
+   "titel": "Erzählcafé für Senior*innen – Sprache im Wandel der Zeiten",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0824,
+   "lat": 50.7758,
+   "start": "2027-01-08",
+   "meta": "Zeitungsmuseum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://izm.de/event/erzaehlcafe-fuer-seniorinnen-sprache-im-wandel-der-zeiten/",
+   "quelle": "https://izm.de/event/erzaehlcafe-fuer-seniorinnen-sprache-im-wandel-der-zeiten/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-neu-die-farben-meines-lebens-2027-01-09",
+   "typ": "event",
+   "titel": "NEU Die Farben meines Lebens",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-09",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/neu-die-farben-meines-lebens/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/neu-die-farben-meines-lebens/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-unesco-weltkulturerbe-in-aachen-2027-01-09",
+   "typ": "event",
+   "titel": "UNESCO Weltkulturerbe in Aachen",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-09",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/unesco-weltkulturerbe-in-aachen-5/",
+   "quelle": "https://centre-charlemagne.eu/termin/unesco-weltkulturerbe-in-aachen-5/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-couven-museum-was-das-herz-erwaermt-kakao-kaffee-zimt--2027-01-09",
+   "typ": "event",
+   "titel": "Was das Herz erwärmt: Kakao, Kaffee, Zimt und Zucker",
+   "text": "Führung.",
+   "lng": 6.0849,
+   "lat": 50.7761,
+   "start": "2027-01-09",
+   "meta": "Couven Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://couven-museum.de/event/was-das-herz-erwaermt-kakao-kaffee-zimt-und-zucker/",
+   "quelle": "https://couven-museum.de/event/was-das-herz-erwaermt-kakao-kaffee-zimt-und-zucker/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-die-heiligen-drei-koenige-im-bild-und-in-2027-01-10",
+   "typ": "event",
+   "titel": "Die Heiligen Drei Könige im Bild und in der Skulptur",
+   "text": "Führung.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-10",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/die-heiligen-drei-koenige-im-bild-und-in-der-skulptur/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/die-heiligen-drei-koenige-im-bild-und-in-der-skulptur/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-zeitungsmuseum-vom-flugblatt-zum-smartphone-2027-01-10",
+   "typ": "event",
+   "titel": "Vom Flugblatt zum Smartphone",
+   "text": "Führung.",
+   "lng": 6.0824,
+   "lat": 50.7758,
+   "start": "2027-01-10",
+   "meta": "Zeitungsmuseum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://izm.de/event/vom-flugblatt-zum-smartphone/",
+   "quelle": "https://izm.de/event/vom-flugblatt-zum-smartphone/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-2-5-km-industriegeschiche-die-juelicher--2027-01-10",
+   "typ": "event",
+   "titel": "2,5 km Industriegeschiche. Die Jülicher Straße",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-10",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-01-10/",
+   "quelle": "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-01-10/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-interkultureller-kunstworkshop-2027-01-12",
+   "typ": "event",
+   "titel": "Interkultureller Kunstworkshop",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-12",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/interkultureller-kunstworkshop-3-2-2-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/interkultureller-kunstworkshop-3-2-2-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-albert-sous-kugelbrunnen-1977-2027-01-12",
+   "typ": "event",
+   "titel": "Albert Sous, Kugelbrunnen, 1977",
+   "text": "Kunstpause.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-12",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/albert-sous-kugelbrunnen-1977/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/albert-sous-kugelbrunnen-1977/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-aachen-und-die-kroenung-2027-01-14",
+   "typ": "event",
+   "titel": "Aachen und die Krönung",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-14",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/aachen-und-die-kroenung-2/",
+   "quelle": "https://centre-charlemagne.eu/termin/aachen-und-die-kroenung-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-die-kunst-der-faelschung-die-faelschung--2027-01-14",
+   "typ": "event",
+   "titel": "Die Kunst der Fälschung – die Fälschung der Kunst",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-14",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/falsch-faelscher-faelschungen-die-kunst-der-faelschung-die-faelschung-der-kunst-2-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/falsch-faelscher-faelschungen-die-kunst-der-faelschung-die-faelschung-der-kunst-2-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-fuehrung-mit-petits-fours-2027-01-15",
+   "typ": "event",
+   "titel": "Führung mit Petits Fours",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-15",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/fuehrung-mit-petits-fours-6-2-2-2-2-2-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/fuehrung-mit-petits-fours-6-2-2-2-2-2-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-von-niedlich-bis-verrufen-tiere-in-der-k-2027-01-17",
+   "typ": "event",
+   "titel": "Von niedlich bis verrufen – Tiere in der Kunst",
+   "text": "Führung.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-17",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/von-niedlich-bis-verrufen-tiere-in-der-kunst-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/von-niedlich-bis-verrufen-tiere-in-der-kunst-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-feuer-und-wasser-in-aachen-2027-01-17",
+   "typ": "event",
+   "titel": "Feuer und Wasser in Aachen",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-17",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/feuer-und-wasser-in-aachen-6/",
+   "quelle": "https://centre-charlemagne.eu/termin/feuer-und-wasser-in-aachen-6/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-couven-museum-tinte-trifft-tusche-tintenfaesser-und-tu-2027-01-17",
+   "typ": "event",
+   "titel": "Tinte trifft Tusche. Tintenfässer und Tuschezeichnungen",
+   "text": "Führung.",
+   "lng": 6.0849,
+   "lat": 50.7761,
+   "start": "2027-01-17",
+   "meta": "Couven Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://couven-museum.de/event/tinte-trifft-tusche-tintenfaesser-und-tuschezeichnungen-8/",
+   "quelle": "https://couven-museum.de/event/tinte-trifft-tusche-tintenfaesser-und-tuschezeichnungen-8/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-familienangebot-fuer-grosse-und-kleine-k-2027-01-17",
+   "typ": "event",
+   "titel": "Familienangebot für große und kleine Künstler*innen",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-17",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/familienangebot-fuer-grosse-und-kleine-kuenstlerinnen-3-2-2-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/familienangebot-fuer-grosse-und-kleine-kuenstlerinnen-3-2-2-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-fuehrung-zollmuseum-2027-01-17",
+   "typ": "event",
+   "titel": "Führung Zollmuseum",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-17",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/fuehrung-zollmuseum-19/",
+   "quelle": "https://centre-charlemagne.eu/termin/fuehrung-zollmuseum-19/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-aus-der-biografie-von-albert-sous-2027-01-17",
+   "typ": "event",
+   "titel": "Aus der Biografie von Albert Sous",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-17",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/aus-der-biografie-von-albert-sous-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/aus-der-biografie-von-albert-sous-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-2-5-km-industriegeschiche-die-juelicher--2027-01-17",
+   "typ": "event",
+   "titel": "2,5 km Industriegeschiche. Die Jülicher Straße",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-17",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-01-17/",
+   "quelle": "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-01-17/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-maarten-de-vos-1532-1603-1604-segnendes--2027-01-19",
+   "typ": "event",
+   "titel": "Maarten de Vos (1532–1603/1604), Segnendes Christkind in Aureole",
+   "text": "Kunstpause.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-19",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/maarten-de-vos-1532-1603-1604-segnendes-christkind-in-aureole/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/maarten-de-vos-1532-1603-1604-segnendes-christkind-in-aureole/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-europa-am-dienstag-2027-01-19",
+   "typ": "event",
+   "titel": "Europa am Dienstag",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-19",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/europa-am-dienstag-11/",
+   "quelle": "https://centre-charlemagne.eu/termin/europa-am-dienstag-11/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-kunst-croissants-und-konfituere-2027-01-20",
+   "typ": "event",
+   "titel": "Kunst, Croissants und Konfitüre",
+   "text": "Führung.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-20",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/kunst-croissants-und-konfituere-5-2-2-2/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/kunst-croissants-und-konfituere-5-2-2-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-suermondt-ludwig-museum-kuratorinnenfuehrung-8222-finderlohn-822-2027-01-21",
+   "typ": "event",
+   "titel": "Finderlohn",
+   "text": "Kuratorinnenführung.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-21",
+   "meta": "Suermondt-Ludwig-Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://suermondt-ludwig-museum.de/event/kuratorinnenfuehrung-finderlohn/",
+   "quelle": "https://suermondt-ludwig-museum.de/event/kuratorinnenfuehrung-finderlohn/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-centre-charlemagne-von-aquae-granni-bis-roma-secunda-2027-01-23",
+   "typ": "event",
+   "titel": "Von Aquae Granni bis Roma Secunda",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-01-23",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/von-aquae-granni-bis-roma-secunda-7/",
+   "quelle": "https://centre-charlemagne.eu/termin/von-aquae-granni-bis-roma-secunda-7/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-couven-museum-kreativitaet-zum-mitmachen-handlettering-2027-01-23",
+   "typ": "event",
+   "titel": "Kreativität zum Mitmachen. Handlettering – die Kunst der schönen…",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.0849,
+   "lat": 50.7761,
+   "start": "2027-01-23",
+   "meta": "Couven Museum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://couven-museum.de/event/kreativitaet-zum-mitmachen-handlettering-die-kunst-der-schoenen-buchstaben/",
+   "quelle": "https://couven-museum.de/event/kreativitaet-zum-mitmachen-handlettering-die-kunst-der-schoenen-buchstaben/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "kk-ludwig-forum-erwachsen-8211-theater-satt-2027-01-23",
+   "typ": "event",
+   "titel": "erwachsen?! – theater satt",
+   "text": "Aus dem Kulturkalender der Stadt Aachen.",
+   "lng": 6.1017334,
+   "lat": 50.7811145,
+   "start": "2027-01-23",
+   "meta": "Ludwig Forum",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://ludwigforum.de/event/erwachsen-theater-satt/",
+   "quelle": "https://ludwigforum.de/event/erwachsen-theater-satt/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "sing-mit-tanja-2027-04-26",
+   "typ": "event",
+   "titel": "Sing mit Tanja!",
+   "text": "Konzert in Grenzlandtheater, Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2027-04-26",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/sing-mit-tanja-2/",
+   "quelle": "https://rausgegangen.de/events/sing-mit-tanja-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "salsa-sunday-2026-12-13",
+   "typ": "event",
+   "titel": "SALSA SUNDAY",
+   "text": "Party in Barbarossa Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.0925,
+   "lat": 50.7714,
+   "start": "2026-12-13",
+   "meta": "Barbarossa Aachen · 19:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/salsa-sunday-29/",
+   "quelle": "https://rausgegangen.de/events/salsa-sunday-29/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "bachata-tuesday-2026-12-15",
+   "typ": "event",
+   "titel": "BACHATA TUESDAY",
+   "text": "Party in Barbarossa Aachen, Beginn 19:30 Uhr.",
+   "lng": 6.0925,
+   "lat": 50.7714,
+   "start": "2026-12-15",
+   "meta": "Barbarossa Aachen · 19:30",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/bachata-tuesday-0/",
+   "quelle": "https://rausgegangen.de/events/bachata-tuesday-0/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "i-love-you-more-melodic-fast-19-12-26-2026-12-19",
+   "typ": "event",
+   "titel": "I LOVE YOU MORE | Melodic / Fast 19.12.26",
+   "text": "Party in DEIN HOTEL EUROPA, Beginn 22:00 Uhr.",
+   "lng": 6.0810781,
+   "lat": 50.7665207,
+   "start": "2026-12-19",
+   "meta": "DEIN HOTEL EUROPA · 22:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/i-love-you-more-melodic-fast-191226-0/",
+   "quelle": "https://rausgegangen.de/events/i-love-you-more-melodic-fast-191226-0/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "am-lie-musical-basierend-auf-dem-film-di-2026-12-09",
+   "typ": "event",
+   "titel": "Amélie Musical basierend auf dem Film \"Die fabelhafte Welt der Amélie\"",
+   "text": "Bühne in Grenzlandtheater, Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-12-09",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/amelie-musical-basierend-auf-dem-film-die-fabelhafte-welt-de-16/",
+   "quelle": "https://rausgegangen.de/events/amelie-musical-basierend-auf-dem-film-die-fabelhafte-welt-de-16/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "tischlein-deck-dich-2026-12-10",
+   "typ": "event",
+   "titel": "Tischlein deck dich",
+   "text": "Bühne in Theater Aachen, Beginn 11:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-10",
+   "meta": "Theater Aachen · 11:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/tischlein-deck-dich-36/",
+   "quelle": "https://rausgegangen.de/events/tischlein-deck-dich-36/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "die-cs-rd-sfuerstin-2026-12-13",
+   "typ": "event",
+   "titel": "Die Csárdásfürstin",
+   "text": "Bühne in Theater Aachen, Beginn 17:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-13",
+   "meta": "Theater Aachen · 17:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/die-csardasfurstin-52/",
+   "quelle": "https://rausgegangen.de/events/die-csardasfurstin-52/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "lucy-4-6-milliarden-jahre-2026-12-13",
+   "typ": "event",
+   "titel": "Lucy (4,6 Milliarden Jahre)",
+   "text": "Bühne in Theater Aachen, Beginn 18:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-13",
+   "meta": "Theater Aachen · 18:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/lucy-46-milliarden-jahre-9/",
+   "quelle": "https://rausgegangen.de/events/lucy-46-milliarden-jahre-9/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "highland-saga-2027-04-16",
+   "typ": "event",
+   "titel": "Highland Saga",
+   "text": "Bühne in Eurogress Aachen, Beginn 19:30 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2027-04-16",
+   "meta": "Eurogress Aachen · 19:30",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/highland-saga-11/",
+   "quelle": "https://rausgegangen.de/events/highland-saga-11/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "fabian-koester-2027-10-03",
+   "typ": "event",
+   "titel": "Fabian Köster",
+   "text": "Show in Eurogress Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2027-10-03",
+   "meta": "Eurogress Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/fabian-koster-39/",
+   "quelle": "https://rausgegangen.de/events/fabian-koster-39/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "fabi-rommel-von-vorn-2026-11-27",
+   "typ": "event",
+   "titel": "Fabi Rommel | \"Von Vorn\"",
+   "text": "Show in Eurogress Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2026-11-27",
+   "meta": "Eurogress Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/fabi-rommel-von-vorn-7/",
+   "quelle": "https://rausgegangen.de/events/fabi-rommel-von-vorn-7/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "lesung-und-gespraech-mit-eva-menasse-2027-04-10",
+   "typ": "event",
+   "titel": "Lesung und Gespräch mit Eva Menasse",
+   "text": "Lesung & Comedy in Mulde, im Ludwig Forum für Internationale Kunst, Aachen, Beginn 18:00 Uhr.",
+   "lng": 6.1017334,
+   "lat": 50.7811145,
+   "start": "2027-04-10",
+   "meta": "Mulde, im Ludwig Forum für Internationale Kunst, Aachen · 18",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/lesung-mit-eva-menasse-0/",
+   "quelle": "https://rausgegangen.de/events/lesung-mit-eva-menasse-0/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "klassikerperlen-2026-12-14",
+   "typ": "event",
+   "titel": "Klassikerperlen",
+   "text": "Film in Apollo Kino & Bar, Beginn 20:00 Uhr.",
+   "lng": 6.078955,
+   "lat": 50.7806829,
+   "start": "2026-12-14",
+   "meta": "Apollo Kino & Bar · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/klassikerperlen-49/",
+   "quelle": "https://rausgegangen.de/events/klassikerperlen-49/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "aachener-weihnachtsmarkt-2026-12-09",
+   "typ": "event",
+   "titel": "Aachener Weihnachtsmarkt",
+   "text": "Markt in Katschhof Aachen, Beginn 11:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-12-09",
+   "meta": "Katschhof Aachen · 11:00",
+   "tags": [
+    "markt",
+    "musik",
+    "fest"
+   ],
+   "link": "https://rausgegangen.de/events/aachener-weihnachtsmarkt-80/",
+   "quelle": "https://rausgegangen.de/events/aachener-weihnachtsmarkt-80/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "bienenweide-e-v-im-weihnachtsdorf-2026-12-15",
+   "typ": "event",
+   "titel": "Bienenweide e.V. im Weihnachtsdorf",
+   "text": "Markt in Elisengarten Aachen, Beginn 18:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-12-15",
+   "meta": "Elisengarten Aachen · 18:00",
+   "tags": [
+    "markt",
+    "musik",
+    "fest"
+   ],
+   "link": "https://rausgegangen.de/events/bienenweide-ev-im-weihnachtsdorf-1/",
+   "quelle": "https://rausgegangen.de/events/bienenweide-ev-im-weihnachtsdorf-1/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "maedchenklamotte-aachen-100-5-arena-2027-05-01",
+   "typ": "event",
+   "titel": "Mädchenklamotte @ Aachen 100.5 Arena",
+   "text": "Markt in 100,5 Arena, Beginn 11:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2027-05-01",
+   "meta": "100,5 Arena · 11:00",
+   "tags": [
+    "markt",
+    "musik",
+    "fest"
+   ],
+   "link": "https://rausgegangen.de/events/madchenklamotte-aachen-1005-arena-7/",
+   "quelle": "https://rausgegangen.de/events/madchenklamotte-aachen-1005-arena-7/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "elf-traps-2027-01-21",
+   "typ": "event",
+   "titel": "Elf Traps",
+   "text": "Konzert im Musikbunker.",
+   "lng": 6.1035274,
+   "lat": 50.7672224,
+   "start": "2027-01-21",
+   "meta": "Musikbunker",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://musikbunkeraachen.bigcartel.com/product/elf-traps-21012027",
+   "quelle": "https://musikbunkeraachen.bigcartel.com/product/elf-traps-21012027",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "das-klugscheisserchen-nach-dem-kinderbuc-2026-12-09",
+   "typ": "event",
+   "titel": "„Das Klugscheißerchen“. Nach dem Kinderbuch von Marc-Uwe Kling und Astrid Henn.",
+   "text": "In Grenzlandtheater. Beginn 09:30 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-12-09",
+   "meta": "Grenzlandtheater · 09:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/das-klugscheisserchen-nach-dem-kinderbuch-von-marc-uwe-kling-und-astrid-henn-5/2026-12-09/1/",
+   "quelle": "https://aachen-kalender.de/event/das-klugscheisserchen-nach-dem-kinderbuch-von-marc-uwe-kling-und-astrid-henn-5/2026-12-09/1/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "53-aachener-weihnachtsmarkt-2026-12-09",
+   "typ": "event",
+   "titel": "„53. Aachener Weihnachtsmarkt“.",
+   "text": "In Aachen, Innenstadtbereich. Beginn 11:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-12-09",
+   "meta": "Aachen, Innenstadtbereich · 11:00",
+   "tags": [
+    "kultur",
+    "musik",
+    "fest"
+   ],
+   "link": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-4/2026-12-09/",
+   "quelle": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-4/2026-12-09/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "altstadtfuehrung-2026-12-09",
+   "typ": "event",
+   "titel": "„Altstadtführung“.",
+   "text": "In Tourist Info, Elisenbrunnen. Beginn 14:00 Uhr.",
+   "lng": 6.0871,
+   "lat": 50.7747,
+   "start": "2026-12-09",
+   "meta": "Tourist Info, Elisenbrunnen · 14:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-12-09/",
+   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-12-09/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "entdeckerstunden-mit-denise-und-sabine-2026-12-09",
+   "typ": "event",
+   "titel": "Entdeckerstunden mit Denise und Sabine.",
+   "text": "In Mayersche Buchhandlung. Beginn 16:30 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2026-12-09",
+   "meta": "Mayersche Buchhandlung · 16:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-35/2026-12-09/",
+   "quelle": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-35/2026-12-09/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "weihnachtliche-livemusik-robert-lottmann-2026-12-09",
+   "typ": "event",
+   "titel": "Weihnachtliche Livemusik: Robert Lottmann.",
+   "text": "In Mayersche Buchhandlung. Beginn 16:30 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2026-12-09",
+   "meta": "Mayersche Buchhandlung · 16:30",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/weihnachtliche-livemusik-robert-lottmann/",
+   "quelle": "https://aachen-kalender.de/event/weihnachtliche-livemusik-robert-lottmann/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "zwei-seiten-buchklub-2026-12-09",
+   "typ": "event",
+   "titel": "„‚Zwei Seiten‘ Buchklub“.",
+   "text": "In Mayersche Buchhandlung. Beginn 18:00 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2026-12-09",
+   "meta": "Mayersche Buchhandlung · 18:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/zwei-seiten-buchklub/",
+   "quelle": "https://aachen-kalender.de/event/zwei-seiten-buchklub/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "buelent-ceylan-diktatuerk-2026-12-09",
+   "typ": "event",
+   "titel": "Bülent Ceylan. „Diktatürk“.",
+   "text": "In Eurogress Aachen. Beginn 20:00 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2026-12-09",
+   "meta": "Eurogress Aachen · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/buelent-ceylan-diktatuerk/",
+   "quelle": "https://aachen-kalender.de/event/buelent-ceylan-diktatuerk/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "am-lie-musical-von-daniel-mess-nathan-ty-2026-12-09",
+   "typ": "event",
+   "titel": "„Amélie“. Musical von Daniel Messé, Nathan Tysen und Craig Lucas.",
+   "text": "In Grenzlandtheater. Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-12-09",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/amelie-musical-von-daniel-messe-nathan-tysen-und-craig-lucas-4/2026-12-09/",
+   "quelle": "https://aachen-kalender.de/event/amelie-musical-von-daniel-messe-nathan-tysen-und-craig-lucas-4/2026-12-09/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "museale-konstruktionen-von-heimat-en-deu-2026-12-10",
+   "typ": "event",
+   "titel": "„Museale Konstruktionen von Heimat(en): deutsch-französisch-belgische Perspektiven“. Aufta",
+   "text": "In Centre Charlemagne. Beginn 08:30 Uhr.",
+   "lng": 6.0864597,
+   "lat": 50.7685241,
+   "start": "2026-12-10",
+   "meta": "Centre Charlemagne · 08:30",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/museale-konstruktionen-von-heimaten-deutsch-franzoesisch-belgische-perspektiven-auftakt/",
+   "quelle": "https://aachen-kalender.de/event/museale-konstruktionen-von-heimaten-deutsch-franzoesisch-belgische-perspektiven-auftakt/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "53-aachener-weihnachtsmarkt-2026-12-10",
+   "typ": "event",
+   "titel": "„53. Aachener Weihnachtsmarkt“.",
+   "text": "In Aachen, Innenstadtbereich. Beginn 11:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-12-10",
+   "meta": "Aachen, Innenstadtbereich · 11:00",
+   "tags": [
+    "kultur",
+    "musik",
+    "fest"
+   ],
+   "link": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-4/2026-12-10/",
+   "quelle": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-4/2026-12-10/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "oeffentliche-senior-innenfuehrung-durch--2026-12-10",
+   "typ": "event",
+   "titel": "Öffentliche Senior*innenführung durch die Dauerausstellung. „Fernöstliche Motive in der bü",
+   "text": "In Couven Museum. Beginn 11:00 Uhr.",
+   "lng": 6.0849,
+   "lat": 50.7761,
+   "start": "2026-12-10",
+   "meta": "Couven Museum · 11:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/oeffentliche-seniorinnenfuehrung-durch-die-dauerausstellung-fernoestliche-motive-in-der-buergerlichen-wohnkultur-des-18-und-19-jahrhunderts/",
+   "quelle": "https://aachen-kalender.de/event/oeffentliche-seniorinnenfuehrung-durch-die-dauerausstellung-fernoestliche-motive-in-der-buergerlichen-wohnkultur-des-18-und-19-jahrhunderts/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "tischlein-deck-dich-ein-familienstueck-v-2026-12-10",
+   "typ": "event",
+   "titel": "„Tischlein deck dich!“ Ein Familienstück von Daniel Cremer nach den Märchen der Brüder Gri",
+   "text": "In Theater Aachen. Beginn 11:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-10",
+   "meta": "Theater Aachen · 11:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/tischlein-deck-dich-ein-familienstueck-von-daniel-cremer-nach-den-maerchen-der-brueder-grimm-5/2026-12-10/",
+   "quelle": "https://aachen-kalender.de/event/tischlein-deck-dich-ein-familienstueck-von-daniel-cremer-nach-den-maerchen-der-brueder-grimm-5/2026-12-10/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "altstadtfuehrung-2026-12-10",
+   "typ": "event",
+   "titel": "„Altstadtführung“.",
+   "text": "In Tourist Info, Elisenbrunnen. Beginn 14:00 Uhr.",
+   "lng": 6.0871,
+   "lat": 50.7747,
+   "start": "2026-12-10",
+   "meta": "Tourist Info, Elisenbrunnen · 14:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-12-10/",
+   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-12-10/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "entdeckerstunden-mit-denise-und-sabine-2026-12-10",
+   "typ": "event",
+   "titel": "Entdeckerstunden mit Denise und Sabine.",
+   "text": "In Mayersche Buchhandlung. Beginn 16:30 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2026-12-10",
+   "meta": "Mayersche Buchhandlung · 16:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-36/2026-12-10/",
+   "quelle": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-36/2026-12-10/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "vhs-aachen-bretter-die-die-welt-bedeuten-2026-12-10",
+   "typ": "event",
+   "titel": "vhs Aachen. „Bretter, die die Welt bedeuten – Bühnenführung im Theater Aachen“.",
+   "text": "In Theater Aachen. Beginn 18:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-10",
+   "meta": "Theater Aachen · 18:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/vhs-aachen-bretter-die-die-welt-bedeuten-buehnenfuehrung-im-theater-aachen-2/",
+   "quelle": "https://aachen-kalender.de/event/vhs-aachen-bretter-die-die-welt-bedeuten-buehnenfuehrung-im-theater-aachen-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "am-lie-musical-von-daniel-mess-nathan-ty-2026-12-10",
+   "typ": "event",
+   "titel": "„Amélie“. Musical von Daniel Messé, Nathan Tysen und Craig Lucas.",
+   "text": "In Grenzlandtheater. Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-12-10",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/amelie-musical-von-daniel-messe-nathan-tysen-und-craig-lucas-4/2026-12-10/",
+   "quelle": "https://aachen-kalender.de/event/amelie-musical-von-daniel-messe-nathan-tysen-und-craig-lucas-4/2026-12-10/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "sabako-feat-tony-lakatos-eine-jazz-reise-2026-12-10",
+   "typ": "event",
+   "titel": "Sabako feat. Tony Lakatos. „Eine Jazz-Reise durch die größten Hits von Eurythmics“. Kammer",
+   "text": "In Theater Aachen. Beginn 20:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-10",
+   "meta": "Theater Aachen · 20:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/kammerjazz-kristin-korb-quartett-eine-jazz-reise-durch-die-groessten-hits-von-eurythmics-sabako-feat-tony-lakatos/",
+   "quelle": "https://aachen-kalender.de/event/kammerjazz-kristin-korb-quartett-eine-jazz-reise-durch-die-groessten-hits-von-eurythmics-sabako-feat-tony-lakatos/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "das-klugscheisserchen-nach-dem-kinderbuc-2026-12-11",
+   "typ": "event",
+   "titel": "„Das Klugscheißerchen“. Nach dem Kinderbuch von Marc-Uwe Kling und Astrid Henn.",
+   "text": "In Grenzlandtheater. Beginn 09:30 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-12-11",
+   "meta": "Grenzlandtheater · 09:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/das-klugscheisserchen-nach-dem-kinderbuch-von-marc-uwe-kling-und-astrid-henn-5/2026-12-11/1/",
+   "quelle": "https://aachen-kalender.de/event/das-klugscheisserchen-nach-dem-kinderbuch-von-marc-uwe-kling-und-astrid-henn-5/2026-12-11/1/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "1-sitzkissenkonzert-elmar-ein-elefant-be-2026-12-11",
+   "typ": "event",
+   "titel": "1. Sitzkissenkonzert. „Elmar – Ein Elefant bekennt Farbe“. AUSVERKAUFT!",
+   "text": "In Theater Aachen. Beginn 10:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-11",
+   "meta": "Theater Aachen · 10:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/1-sitzkissenkonzert-elmar-ein-elefant-bekennt-farbe-ausverkauft-3/2026-12-11/1/",
+   "quelle": "https://aachen-kalender.de/event/1-sitzkissenkonzert-elmar-ein-elefant-bekennt-farbe-ausverkauft-3/2026-12-11/1/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "zucker-erzaehlcaf-fuer-senior-innen-im-i-2026-12-11",
+   "typ": "event",
+   "titel": "„Zucker“. Erzählcafé für Senior*innen im IZM.",
+   "text": "In Int. Zeitungsmuseum (IZM). Beginn 10:30 Uhr.",
+   "lng": 6.0824,
+   "lat": 50.7758,
+   "start": "2026-12-11",
+   "meta": "Int. Zeitungsmuseum (IZM) · 10:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/zucker-erzaehlcafe-fuer-seniorinnen-im-izm/",
+   "quelle": "https://aachen-kalender.de/event/zucker-erzaehlcafe-fuer-seniorinnen-im-izm/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "53-aachener-weihnachtsmarkt-2026-12-11",
+   "typ": "event",
+   "titel": "„53. Aachener Weihnachtsmarkt“.",
+   "text": "In Aachen, Innenstadtbereich. Beginn 11:00 Uhr.",
+   "lng": 6.0838,
+   "lat": 50.776,
+   "start": "2026-12-11",
+   "meta": "Aachen, Innenstadtbereich · 11:00",
+   "tags": [
+    "kultur",
+    "musik",
+    "fest"
+   ],
+   "link": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-4/2026-12-11/",
+   "quelle": "https://aachen-kalender.de/event/53-aachener-weihnachtsmarkt-4/2026-12-11/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "idyll-gosse-ok-coach-2027-01-23",
+   "typ": "event",
+   "titel": "IDYLL/GOSSE/OK COACH",
+   "text": "In Musikbunker Aachen. Beginn 19:00 Uhr.",
+   "lng": 6.1035274,
+   "lat": 50.7672224,
+   "start": "2027-01-23",
+   "meta": "Musikbunker Aachen · 19:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://mubu.ac/event/chopped-off-records/",
+   "quelle": "https://mubu.ac/event/chopped-off-records/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "pilot-radio-live-aus-der-raststaette-2026-12-09",
+   "typ": "event",
+   "titel": "Pilot Radio live aus der Raststätte",
+   "text": "In Raststätte. Beginn 18:00 Uhr.",
+   "lng": 6.0939733,
+   "lat": 50.77161,
+   "start": "2026-12-09",
+   "meta": "Raststätte · 18:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://raststaette.org/termine/pilot-radio-live-aus-der-raststaette-2/",
+   "quelle": "https://raststaette.org/termine/pilot-radio-live-aus-der-raststaette-2/",
+   "hinzu": "2026-12-09"
+  },
+  {
+   "id": "pilot-radio-live-aus-der-raststaette-2026-12-16",
+   "typ": "event",
+   "titel": "Pilot Radio live aus der Raststätte",
+   "text": "In Raststätte. Beginn 18:00 Uhr.",
+   "lng": 6.0939733,
+   "lat": 50.77161,
+   "start": "2026-12-16",
+   "meta": "Raststätte · 18:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://raststaette.org/termine/pilot-radio-live-aus-der-raststaette-3/",
+   "quelle": "https://raststaette.org/termine/pilot-radio-live-aus-der-raststaette-3/",
+   "hinzu": "2026-12-09"
   }
  ]
 }
