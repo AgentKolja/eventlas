@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-30",
  "hinweis": "Schema: typ event|angebot|hilfe|spot · tags[] · quelle (Beleg-URL) · link (CTA) · hot (beliebt) · hinzu (Aufnahmedatum) · saison {von,bis als MM-TT, jaehrlich wiederkehrend} · fest:true = wird vom Auto-Update nie geloescht.",
  "pins": [
   {
@@ -848,165 +848,6 @@
    "fest": true
   },
   {
-   "id": "varell-franz",
-   "typ": "event",
-   "titel": "Isabel Varell im FRANZ",
-   "text": "Musik- und Entertainment-Abend: Die guten alten Zeiten sind jetzt — im Kulturzentrum FRANZ, Franzstraße.",
-   "lng": 6.079,
-   "lat": 50.7709,
-   "start": "2026-09-25",
-   "meta": "FRANZ · abends",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "quelle": "https://rausgegangen.de/aachen/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "kunstroute",
-   "typ": "event",
-   "titel": "Aachener Kunstroute",
-   "text": "Offene Ateliers, Galerien und Kunstorte in der Innenstadt. Vernissage Fr 20 Uhr, Sa/So jeweils 11–18 Uhr, Eintritt frei.",
-   "lng": 6.0865,
-   "lat": 50.777,
-   "start": "2026-09-25",
-   "ende": "2026-09-27",
-   "meta": "stadtweit · frei",
-   "tags": [
-    "kultur"
-   ],
-   "quelle": "https://www.aachenerkunstroute.de/aachener-kunstroute-2026-die-vorbereitungen-laufen.html",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "reis-spuelmachine",
-   "typ": "event",
-   "titel": "Reis Against The Spülmachine",
-   "text": "Song-Parodien-Comedy des Duos im Kulturzentrum FRANZ — Tourlaub-Programm.",
-   "lng": 6.079,
-   "lat": 50.7709,
-   "start": "2026-09-26",
-   "meta": "FRANZ · abends",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "quelle": "https://rausgegangen.de/aachen/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "altstadtflohmarkt",
-   "typ": "event",
-   "titel": "Altstadtflohmarkt am Katschhof",
-   "text": "Flohmarkt vor der Kulisse von Dom und Rathaus, 11–18 Uhr — einer von vier Terminen pro Jahr.",
-   "lng": 6.0834,
-   "lat": 50.7756,
-   "start": "2026-09-27",
-   "meta": "Katschhof · 11–18 Uhr",
-   "tags": [
-    "markt"
-   ],
-   "quelle": "https://www.melan.de/fuer-alle/standorte/details/~/Aachen-Altstadt-1o/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "burg-menschenrechte",
-   "typ": "event",
-   "titel": "Menschenrechte der Anderen (Vortrag)",
-   "text": "Vortrag von Prof. Dr. Alfred Hirsch auf der Burg Frankenberg. Beginn 19 Uhr.",
-   "lng": 6.1038202,
-   "lat": 50.7678212,
-   "start": "2026-09-24",
-   "meta": "Burg Frankenberg · 19 Uhr",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://burgfrankenberg.de/programm/",
-   "quelle": "https://burgfrankenberg.de/programm/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "mubu-maria-iskariot",
-   "typ": "event",
-   "titel": "Maria Iskariot",
-   "text": "Konzert im Musikbunker. Beginn bereits um 19 Uhr.",
-   "lng": 6.1035274,
-   "lat": 50.7672224,
-   "start": "2026-09-25",
-   "meta": "Musikbunker · 19 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://mubu.ac/",
-   "quelle": "https://mubu.ac/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "mubu-hellhookah",
-   "typ": "event",
-   "titel": "Hellhookah + Hell Gate",
-   "text": "Doppelkonzert im Musikbunker. Beginn 20 Uhr.",
-   "lng": 6.1035274,
-   "lat": 50.7672224,
-   "start": "2026-09-26",
-   "meta": "Musikbunker · 20 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://mubu.ac/",
-   "quelle": "https://mubu.ac/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "mubu-eivind-aarset",
-   "typ": "event",
-   "titel": "Eivind Aarset 4tet",
-   "text": "Der norwegische Gitarrist tritt mit seinem Quartett auf. Bestuhlt, Beginn 19 Uhr.",
-   "lng": 6.1035274,
-   "lat": 50.7672224,
-   "start": "2026-09-27",
-   "meta": "Musikbunker · 19 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://mubu.ac/",
-   "quelle": "https://mubu.ac/",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "kurhaus-capella",
-   "typ": "event",
-   "titel": "Capella a Capella singt Comedian Harmonists",
-   "text": "A-cappella-Konzert im Neuen Kurhaus. Beginn 17 Uhr.",
-   "lng": 6.0930307,
-   "lat": 50.7816451,
-   "start": "2026-09-27",
-   "meta": "Neues Kurhaus · 17 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.aachen-event.com/veranstaltungskalender",
-   "quelle": "https://www.aachen-event.com/veranstaltungskalender",
-   "hinzu": "2026-08-08"
-  },
-  {
-   "id": "domkeller-musisheans",
-   "typ": "event",
-   "titel": "MusiSHEans",
-   "text": "Konzert der Reihe Montagskonzerte im Domkeller. Beginn 20 Uhr.",
-   "lng": 6.0853144,
-   "lat": 50.775721,
-   "start": "2026-09-28",
-   "meta": "Domkeller · 20 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://www.domkeller.de/",
-   "quelle": "https://www.domkeller.de/",
-   "hinzu": "2026-08-08"
-  },
-  {
    "id": "klangbruecke-fuchsthone",
    "typ": "event",
    "titel": "Fuchsthone Orchestra — Peaks & Plots",
@@ -1136,81 +977,6 @@
    "hinzu": "2026-08-08"
   },
   {
-   "id": "real-berlin-street-swing-2026-09-25",
-   "typ": "event",
-   "titel": "Real Berlin Street Swing",
-   "text": "Konzertabend der Kulturinitiative Kornelimünster mit Swing-Musik in historischem Ambiente.",
-   "lng": 6.1655,
-   "lat": 50.7315,
-   "start": "2026-09-25",
-   "meta": "Kulturinitiative Kornelimünster",
-   "tags": [
-    "musik"
-   ],
-   "quelle": "https://kulturkik.de/",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "jesus-lives-in-vegas-konzert-2026-09-26",
-   "typ": "event",
-   "titel": "Jesus Lives in Vegas – Konzert",
-   "text": "Live-Konzert im kleinen Kulturraum Le Suk, der ehemaligen Atelier-Bühne in der Lothringerstraße.",
-   "lng": 6.1,
-   "lat": 50.765,
-   "start": "2026-09-26",
-   "meta": "Le Suk, Lothringerstraße 91 · abends",
-   "tags": [
-    "musik"
-   ],
-   "quelle": "https://www.songkick.com/metro-areas/28429-germany-aachen/2026",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "diver-friends-festival-open-birthday-bas-2026-09-26",
-   "typ": "event",
-   "titel": "Diver & Friends Festival – Open Birthday Bash",
-   "text": "Benefiz-Gala mit Live-Acts aus den Bereichen EBM, Synthpop und Dark Electro, veranstaltet in der Area 28.",
-   "lng": 6.098,
-   "lat": 50.769,
-   "start": "2026-09-26",
-   "meta": "Area 28, Grüner Weg 28 · abends",
-   "tags": [
-    "musik"
-   ],
-   "quelle": "https://www.eventfinder.de/veranstaltungsort/154476/area-28-in-aachen/",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "hattler-25-jahre-jubilaeumskonzert-2026-09-27",
-   "typ": "event",
-   "titel": "Hattler – 25 Jahre Jubiläumskonzert",
-   "text": "Bassist Hellmut Hattler (Kraan, Tab Two) feiert mit einem Jubiläumskonzert 25 Jahre seiner Solokarriere.",
-   "lng": 6.098,
-   "lat": 50.769,
-   "start": "2026-09-27",
-   "meta": "Area 28, Grüner Weg 28 · Einlass 19:00, Beginn 20:00",
-   "tags": [
-    "musik"
-   ],
-   "quelle": "https://ticketree.de/event-kategorie/mufab-area-28/",
-   "hinzu": "2026-08-16"
-  },
-  {
-   "id": "arcadie-quartett-walzer-milonga-co-2026-09-27",
-   "typ": "event",
-   "titel": "arcadie quartett – Walzer, Milonga & Co.",
-   "text": "Das Aachener Flötenquartett arcadie präsentiert im Ballsaal des Alten Kurhauses ein Programm mit Tänzen aus aller Welt für Flötenquartett.",
-   "lng": 6.0919,
-   "lat": 50.7795,
-   "start": "2026-09-27",
-   "meta": "Altes Kurhaus, Monheimsallee 44 · 17:00 Uhr",
-   "tags": [
-    "musik"
-   ],
-   "quelle": "https://www.aachen.de/services/presse/pressemitteilungen/2026/juni/150626-arcadie-quartett/",
-   "hinzu": "2026-08-16"
-  },
-  {
    "id": "wochenmarkt-brand",
    "typ": "event",
    "titel": "Wochenmarkt Brand",
@@ -1238,52 +1004,6 @@
     "markt"
    ],
    "quelle": "https://www.klenkes.de/markt-und-messe/markt/event/5f1859a13d65a16a75459018.637cd5b418876943567519d3.buecherbasar",
-   "hinzu": "2026-08-17"
-  },
-  {
-   "id": "filmfest-aachen-2026-09-24",
-   "typ": "event",
-   "titel": "Filmfest Aachen",
-   "text": "Die zweite Auflage des Aachener Filmfests bespielt alle vier Säle des Apollo-Kinos mit rund 30 Filmen, Workshops und Gesprächen. Das Festival läuft über vier Tage plus Eröffnungsnacht.",
-   "lng": 6.0779,
-   "lat": 50.7794,
-   "start": "2026-09-24",
-   "ende": "2026-09-27",
-   "meta": "Apollo Kino, Pontstraße 141–149",
-   "tags": [
-    "kultur"
-   ],
-   "quelle": "https://www.aachener-zeitung.de/lokales/region-aachen/aachen/zweites-filmfest-aachen-mehr-tage-mehr-filme-mehr-programm/144578414.html",
-   "hinzu": "2026-08-17"
-  },
-  {
-   "id": "forced-to-mode-depeche-mode-tribute-2026-09-24",
-   "typ": "event",
-   "titel": "Forced To Mode – Depeche-Mode-Tribute",
-   "text": "Die Tribute-Band lässt den Sound der ikonischen Depeche-Mode-Ära mit wechselnden Setlists wieder aufleben. Auch seltene, live kaum gespielte Songs stehen auf dem Programm.",
-   "lng": 6.1215,
-   "lat": 50.7669,
-   "start": "2026-09-24",
-   "meta": "Saalbau Rothe Erde · 21:30 Uhr · teilweise frei",
-   "tags": [
-    "musik"
-   ],
-   "quelle": "https://www.wasgehtapp.de/location.php?id=6039",
-   "hinzu": "2026-08-17"
-  },
-  {
-   "id": "der-zerbrochne-krug-premiere-2026-09-24",
-   "typ": "event",
-   "titel": "Der zerbrochne Krug – Premiere",
-   "text": "Kleists Komödienklassiker über Stolpersteine und Selbsttäuschung feiert Premiere im Grenzlandtheater. Ein Justizfall gerät zur Farce um Lug und Trug.",
-   "lng": 6.087,
-   "lat": 50.7745,
-   "start": "2026-09-24",
-   "meta": "Grenzlandtheater Aachen",
-   "tags": [
-    "kultur"
-   ],
-   "quelle": "https://grenzlandtheater.de/category/spielplan/",
    "hinzu": "2026-08-17"
   },
   {
@@ -1367,313 +1087,6 @@
    ],
    "link": "https://ludwigforum.de/event/play-with-clay/",
    "quelle": "https://ludwigforum.de/event/play-with-clay/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-suermondt-ludwig-museum-suermondt-kunst-treff-2026-09-24",
-   "typ": "event",
-   "titel": "Suermondt-Kunst-Treff",
-   "text": "Führung.",
-   "lng": 6.0905,
-   "lat": 50.7712,
-   "start": "2026-09-24",
-   "meta": "Suermondt-Ludwig-Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://suermondt-ludwig-museum.de/event/suermondt-kunst-treff-6-2-2-2-2/",
-   "quelle": "https://suermondt-ludwig-museum.de/event/suermondt-kunst-treff-6-2-2-2-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-klangbruecke-im-alten-kurhaus-eu-jazz-8211-real-book-live-2026-09-24",
-   "typ": "event",
-   "titel": "EU JAZZ – REAL BOOK LIVE !",
-   "text": "Konzert.",
-   "lng": 6.0888792,
-   "lat": 50.7769983,
-   "start": "2026-09-24",
-   "meta": "Klangbrücke im Alten Kurhaus",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://altes-kurhaus-aachen.de/veranstaltung/eu-jazz-real-book-live/",
-   "quelle": "https://altes-kurhaus-aachen.de/veranstaltung/eu-jazz-real-book-live/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-suermondt-ludwig-museum-stickwerkstatt-caf-wunderkammer-2026-09-25",
-   "typ": "event",
-   "titel": "Stickwerkstatt Café Wunderkammer",
-   "text": "Aus dem Kulturkalender der Stadt Aachen.",
-   "lng": 6.0905,
-   "lat": 50.7712,
-   "start": "2026-09-25",
-   "meta": "Suermondt-Ludwig-Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://suermondt-ludwig-museum.de/event/stickwerkstatt-cafe-wunderkammer-10-2-2/2026-09-25/",
-   "quelle": "https://suermondt-ludwig-museum.de/event/stickwerkstatt-cafe-wunderkammer-10-2-2/2026-09-25/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-couven-museum-tinte-trifft-tusche-tintenfaesser-und-tu-2026-09-25",
-   "typ": "event",
-   "titel": "Tinte trifft Tusche. Tintenfässer und Tuschezeichnungen",
-   "text": "Eröffnung.",
-   "lng": 6.0849,
-   "lat": 50.7761,
-   "start": "2026-09-25",
-   "meta": "Couven Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://couven-museum.de/event/tinte-trifft-tusche-tintenfaesser-und-tuschezeichnungen-2/",
-   "quelle": "https://couven-museum.de/event/tinte-trifft-tusche-tintenfaesser-und-tuschezeichnungen-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-couven-museum-aachener-kunstroute-2026-09-26",
-   "typ": "event",
-   "titel": "Aachener Kunstroute",
-   "text": "Aktionstag.",
-   "lng": 6.0849,
-   "lat": 50.7761,
-   "start": "2026-09-26",
-   "ende": "2026-09-28",
-   "meta": "Couven Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://couven-museum.de/event/aachener-kunstroute-2/",
-   "quelle": "https://couven-museum.de/event/aachener-kunstroute-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-ludwig-forum-aachener-kunstroute-2026-2026-09-26",
-   "typ": "event",
-   "titel": "Aachener Kunstroute 2026",
-   "text": "Führung.",
-   "lng": 6.1017334,
-   "lat": 50.7811145,
-   "start": "2026-09-26",
-   "ende": "2026-09-27",
-   "meta": "Ludwig Forum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://ludwigforum.de/event/aachener-kunstroute-2026/",
-   "quelle": "https://ludwigforum.de/event/aachener-kunstroute-2026/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-ludwig-forum-frauen-kunst-amp-fokus-slow-looking-fuer-2026-09-26",
-   "typ": "event",
-   "titel": "Frauen, Kunst & Fokus: Slow Looking für neue Klarheit und innere…",
-   "text": "Aus dem Kulturkalender der Stadt Aachen.",
-   "lng": 6.1017334,
-   "lat": 50.7811145,
-   "start": "2026-09-26",
-   "meta": "Ludwig Forum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://ludwigforum.de/event/frauen-kunst-fokus-slow-looking-fuer-neue-klarheit-und-innere-staerke/",
-   "quelle": "https://ludwigforum.de/event/frauen-kunst-fokus-slow-looking-fuer-neue-klarheit-und-innere-staerke/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-centre-charlemagne-baden-pilgern-printen-8211-2000-jahre-ku-2026-09-26",
-   "typ": "event",
-   "titel": "Baden, Pilgern, Printen – 2000 Jahre Kulturgeschichte",
-   "text": "Führung.",
-   "lng": 6.0836,
-   "lat": 50.7757,
-   "start": "2026-09-26",
-   "meta": "Centre Charlemagne",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://centre-charlemagne.eu/termin/baden-pilgern-printen-2000-jahre-kulturgeschichte-10/",
-   "quelle": "https://centre-charlemagne.eu/termin/baden-pilgern-printen-2000-jahre-kulturgeschichte-10/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-suermondt-ludwig-museum-aachener-kunstroute-im-slm-2026-09-26",
-   "typ": "event",
-   "titel": "Aachener Kunstroute im SLM",
-   "text": "Führung.",
-   "lng": 6.0905,
-   "lat": 50.7712,
-   "start": "2026-09-26",
-   "meta": "Suermondt-Ludwig-Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://suermondt-ludwig-museum.de/event/aachener-kunstroute-im-slm-2/",
-   "quelle": "https://suermondt-ludwig-museum.de/event/aachener-kunstroute-im-slm-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-couven-museum-oeffentliche-sonntags-fuehrung-2026-09-27",
-   "typ": "event",
-   "titel": "Öffentliche Sonntags-Führung",
-   "text": "Aus dem Kulturkalender der Stadt Aachen.",
-   "lng": 6.0849,
-   "lat": 50.7761,
-   "start": "2026-09-27",
-   "meta": "Couven Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://couven-museum.de/event/oeffentliche-sonntags-fuehrung-25/",
-   "quelle": "https://couven-museum.de/event/oeffentliche-sonntags-fuehrung-25/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-suermondt-ludwig-museum-die-villa-cassalette-8211-vom-wohnpalast-2026-09-27",
-   "typ": "event",
-   "titel": "Die Villa Cassalette – vom Wohnpalast zum Kunstpalast",
-   "text": "Führung.",
-   "lng": 6.0905,
-   "lat": 50.7712,
-   "start": "2026-09-27",
-   "meta": "Suermondt-Ludwig-Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://suermondt-ludwig-museum.de/event/die-villa-cassalette-vom-wohnpalast-zum-kunstpalast-2-2/",
-   "quelle": "https://suermondt-ludwig-museum.de/event/die-villa-cassalette-vom-wohnpalast-zum-kunstpalast-2-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-suermondt-ludwig-museum-aachener-kunstroute-im-slm-2026-09-27",
-   "typ": "event",
-   "titel": "Aachener Kunstroute im SLM",
-   "text": "Führung.",
-   "lng": 6.0905,
-   "lat": 50.7712,
-   "start": "2026-09-27",
-   "meta": "Suermondt-Ludwig-Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://suermondt-ludwig-museum.de/event/aachener-kunstroute-im-slm-2-2/",
-   "quelle": "https://suermondt-ludwig-museum.de/event/aachener-kunstroute-im-slm-2-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-centre-charlemagne-game-of-throne-8211-von-karl-dem-grossen-2026-09-27",
-   "typ": "event",
-   "titel": "Game of Throne – Von Karl dem Großen zur Königstradition",
-   "text": "Führung.",
-   "lng": 6.0836,
-   "lat": 50.7757,
-   "start": "2026-09-27",
-   "meta": "Centre Charlemagne",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://centre-charlemagne.eu/termin/game-of-throne-von-karl-dem-grossen-zur-koenigstradition-10/",
-   "quelle": "https://centre-charlemagne.eu/termin/game-of-throne-von-karl-dem-grossen-zur-koenigstradition-10/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-zeitungsmuseum-flavienne-nguemdjo-essentia-nostra-2026-09-27",
-   "typ": "event",
-   "titel": "Essentia Nostra",
-   "text": "Flavienne Nguemdjo:. Eröffnung.",
-   "lng": 6.0824,
-   "lat": 50.7758,
-   "start": "2026-09-27",
-   "meta": "Zeitungsmuseum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://izm.de/event/flavienne-nguemdjo-essentia-nostra-2/",
-   "quelle": "https://izm.de/event/flavienne-nguemdjo-essentia-nostra-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-ludwig-forum-familienbande-2026-09-27",
-   "typ": "event",
-   "titel": "Familienbande",
-   "text": "Aus dem Kulturkalender der Stadt Aachen.",
-   "lng": 6.1017334,
-   "lat": 50.7811145,
-   "start": "2026-09-27",
-   "meta": "Ludwig Forum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://ludwigforum.de/event/familienbande-2/",
-   "quelle": "https://ludwigforum.de/event/familienbande-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-suermondt-ludwig-museum-paul-paeschke-berliner-schloss-und-lustg-2026-09-29",
-   "typ": "event",
-   "titel": "Paul Paeschke, Berliner Schloss und Lustgarten, 1911",
-   "text": "Kunstpause.",
-   "lng": 6.0905,
-   "lat": 50.7712,
-   "start": "2026-09-29",
-   "meta": "Suermondt-Ludwig-Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://suermondt-ludwig-museum.de/event/paul-paeschke-berliner-schloss-und-lustgarten-1911/",
-   "quelle": "https://suermondt-ludwig-museum.de/event/paul-paeschke-berliner-schloss-und-lustgarten-1911/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-suermondt-ludwig-museum-suermondt-museumsclub-2026-09-29",
-   "typ": "event",
-   "titel": "Suermondt-Museumsclub",
-   "text": "Aus dem Kulturkalender der Stadt Aachen.",
-   "lng": 6.0905,
-   "lat": 50.7712,
-   "start": "2026-09-29",
-   "meta": "Suermondt-Ludwig-Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://suermondt-ludwig-museum.de/event/suermondt-museumsclub-12-2/2026-09-29/",
-   "quelle": "https://suermondt-ludwig-museum.de/event/suermondt-museumsclub-12-2/2026-09-29/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-couven-museum-alles-couven-oder-was-2026-09-30",
-   "typ": "event",
-   "titel": "Alles Couven oder was?",
-   "text": "Führung.",
-   "lng": 6.0849,
-   "lat": 50.7761,
-   "start": "2026-09-30",
-   "meta": "Couven Museum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://couven-museum.de/event/alles-couven-oder-was-18/",
-   "quelle": "https://couven-museum.de/event/alles-couven-oder-was-18/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kk-zeitungsmuseum-25-jahre-9-11-8211-ein-bildgewaltiges-me-2026-09-30",
-   "typ": "event",
-   "titel": "25 Jahre 9/11 – Ein bildgewaltiges Medienereignis",
-   "text": "Vortrag.",
-   "lng": 6.0824,
-   "lat": 50.7758,
-   "start": "2026-09-30",
-   "meta": "Zeitungsmuseum",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://izm.de/event/20-jahre-9-11-ein-bildgewaltiges-medienereignis/",
-   "quelle": "https://izm.de/event/20-jahre-9-11-ein-bildgewaltiges-medienereignis/",
    "hinzu": "2026-09-11"
   },
   {
@@ -2532,89 +1945,6 @@
    "hinzu": "2026-09-11"
   },
   {
-   "id": "for-the-face-the-great-faults-2026-09-25",
-   "typ": "event",
-   "titel": "For The Face + The Great Faults",
-   "text": "Konzert in Gut Branderhof, Beginn 19:00 Uhr.",
-   "lng": 6.0847,
-   "lat": 50.775,
-   "start": "2026-09-25",
-   "meta": "Gut Branderhof · 19:00",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/for-the-face-the-great-faults-0/",
-   "quelle": "https://rausgegangen.de/events/for-the-face-the-great-faults-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "isabel-varell-die-guten-alten-zeiten-sin-2026-09-25",
-   "typ": "event",
-   "titel": "Isabel Varell: Die guten alten Zeiten sind jetzt",
-   "text": "Konzert in FRANZ - Aachen, Beginn 20:00 Uhr.",
-   "lng": 6.0864597,
-   "lat": 50.7685241,
-   "start": "2026-09-25",
-   "meta": "FRANZ - Aachen · 20:00",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "link": "https://rausgegangen.de/events/isabel-varell-die-guten-alten-zeiten-sind-jetzt-7/",
-   "quelle": "https://rausgegangen.de/events/isabel-varell-die-guten-alten-zeiten-sind-jetzt-7/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "hellhookah-und-hell-gate-2026-09-26",
-   "typ": "event",
-   "titel": "Hellhookah und Hell Gate",
-   "text": "Konzert in Musikbunker Aachen, Beginn 20:00 Uhr.",
-   "lng": 6.1035274,
-   "lat": 50.7672224,
-   "start": "2026-09-26",
-   "meta": "Musikbunker Aachen · 20:00",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/hellhookah-und-hell-gate-0/",
-   "quelle": "https://rausgegangen.de/events/hellhookah-und-hell-gate-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "reis-against-the-spuelmachine-tourlaub-2026-09-26",
-   "typ": "event",
-   "titel": "Reis Against The Spülmachine Tourlaub",
-   "text": "Konzert in FRANZ - Aachen, Beginn 20:00 Uhr.",
-   "lng": 6.0864597,
-   "lat": 50.7685241,
-   "start": "2026-09-26",
-   "meta": "FRANZ - Aachen · 20:00",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "link": "https://rausgegangen.de/events/reis-against-the-spulmachine-tourlaub-10/",
-   "quelle": "https://rausgegangen.de/events/reis-against-the-spulmachine-tourlaub-10/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "arcadie-quartett-2026-09-27",
-   "typ": "event",
-   "titel": "arcadie quartett",
-   "text": "Konzert in Altes Kurhaus Aachen, Beginn 17:00 Uhr.",
-   "lng": 6.0888792,
-   "lat": 50.7769983,
-   "start": "2026-09-27",
-   "meta": "Altes Kurhaus Aachen · 17:00",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "link": "https://rausgegangen.de/events/arcadie-quartett-0/",
-   "quelle": "https://rausgegangen.de/events/arcadie-quartett-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
    "id": "16-jahre-franz-konzert-mit-spy-kowlik-un-2026-10-02",
    "typ": "event",
    "titel": "16 Jahre FRANZ – Konzert mit Spy Kowlik und Aftershow-Party",
@@ -3263,22 +2593,6 @@
    "hinzu": "2026-09-11"
   },
   {
-   "id": "ss-ue-2026-09-26",
-   "typ": "event",
-   "titel": "𝐆𝐨𝐥𝐝𝐞𝐧 𝐁𝐞𝐚𝐭𝐬 – 𝐝𝐢𝐞 𝐠𝐫𝐨ß𝐞 Ü𝟒𝟎 𝐏𝐚𝐫𝐭𝐲 𝐢𝐧 𝐀𝐚𝐜𝐡𝐞𝐧 ✨",
-   "text": "Party in Barbarossa Aachen, Beginn 21:00 Uhr.",
-   "lng": 6.0925,
-   "lat": 50.7714,
-   "start": "2026-09-26",
-   "meta": "Barbarossa Aachen · 21:00",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/golden-beats-die-groe-u40-party-in-aachen-1/",
-   "quelle": "https://rausgegangen.de/events/golden-beats-die-groe-u40-party-in-aachen-1/",
-   "hinzu": "2026-09-11"
-  },
-  {
    "id": "die-groesste-erstiparty-aachen-barbaross-2026-10-01",
    "typ": "event",
    "titel": "Die größte Erstiparty Aachen - Barbarossa | Do, 01.10. & Do, 08.10.",
@@ -3477,567 +2791,6 @@
    "hinzu": "2026-09-11"
   },
   {
-   "id": "eine-krankheit-wie-ein-gedicht-kinotour--2026-09-24",
-   "typ": "event",
-   "titel": "EINE KRANKHEIT WIE EIN GEDICHT // Kinotour beim Filmfest Aachen 2026 & Filmgespräch",
-   "text": "Film in Apollo Kino & Bar, Beginn 18:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-24",
-   "meta": "Apollo Kino & Bar · 18:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/eine-krankheit-wie-ein-gedicht-kinotour-in-aachen-filmgespra-0/",
-   "quelle": "https://rausgegangen.de/events/eine-krankheit-wie-ein-gedicht-kinotour-in-aachen-filmgespra-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "schau-mich-nicht-so-boese-an-filmfest-aa-2026-09-24",
-   "typ": "event",
-   "titel": "Schau mich nicht so böse an (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 18:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-24",
-   "meta": "Apollo Kino & Bar · 18:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/schau-mich-nicht-so-bose-an-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/schau-mich-nicht-so-bose-an-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "on-the-silver-globe-filmfest-aachen-2026-2026-09-24",
-   "typ": "event",
-   "titel": "On the Silver Globe (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 19:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-24",
-   "meta": "Apollo Kino & Bar · 19:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/one-the-silver-globe-0/",
-   "quelle": "https://rausgegangen.de/events/one-the-silver-globe-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "nunkui-filmfest-aachen-2026-2026-09-24",
-   "typ": "event",
-   "titel": "Nunkui (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 20:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-24",
-   "meta": "Apollo Kino & Bar · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/nunkui-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/nunkui-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "ghost-in-the-cell-filmfest-aachen-2026-2026-09-24",
-   "typ": "event",
-   "titel": "Ghost in the Cell (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 22:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-24",
-   "meta": "Apollo Kino & Bar · 22:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/ghost-in-the-cell-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/ghost-in-the-cell-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "ancestral-visions-of-future-filmfest-aac-2026-09-25",
-   "typ": "event",
-   "titel": "Ancestral Visions of Future (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 13:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 13:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/ancestral-visions-of-future-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/ancestral-visions-of-future-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "unter-einem-dach-filmfest-aachen-2026-2026-09-25",
-   "typ": "event",
-   "titel": "Unter einem Dach (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 14:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 14:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/unter-einem-dach-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/unter-einem-dach-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "whispers-in-may-filmfest-aachen-2026-2026-09-25",
-   "typ": "event",
-   "titel": "Whispers in May (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 15:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 15:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/whispers-in-may-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/whispers-in-may-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "uchronia-filmfest-aachen-2026-2026-09-25",
-   "typ": "event",
-   "titel": "Uchronia (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 15:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 15:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/uchronia-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/uchronia-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "noah-filmfest-aachen-2026-2026-09-25",
-   "typ": "event",
-   "titel": "Noah (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 17:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 17:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/noah-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/noah-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "lightpillar-2026-09-25",
-   "typ": "event",
-   "titel": "Lightpillar",
-   "text": "Film in Apollo Kino & Bar, Beginn 17:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 17:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/lightpillar-0/",
-   "quelle": "https://rausgegangen.de/events/lightpillar-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "zusammen-ist-man-weniger-getrennt-filmfe-2026-09-25",
-   "typ": "event",
-   "titel": "Zusammen ist man weniger getrennt (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 18:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 18:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/zusammen-ist-man-weniger-getrennt-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/zusammen-ist-man-weniger-getrennt-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "begotten-filmfest-aachen-2026-2026-09-25",
-   "typ": "event",
-   "titel": "Begotten (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 19:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 19:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/begotten-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/begotten-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "i-lost-sight-of-the-landscape-filmfest-a-2026-09-25",
-   "typ": "event",
-   "titel": "I Lost Sight Of The Landscape (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 20:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/i-lost-sight-of-the-landscape-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/i-lost-sight-of-the-landscape-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "the-uncertainty-principle-filmfest-aache-2026-09-25",
-   "typ": "event",
-   "titel": "The Uncertainty Principle (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 20:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/the-uncertainty-principle-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/the-uncertainty-principle-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "let-s-scare-jessica-to-death-filmfest-aa-2026-09-25",
-   "typ": "event",
-   "titel": "Let’s Scare Jessica To Death (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 22:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 22:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/lets-scare-jessica-to-death-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/lets-scare-jessica-to-death-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "kinki-filmfest-aachen-2026-2026-09-25",
-   "typ": "event",
-   "titel": "Kinki (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 22:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-25",
-   "meta": "Apollo Kino & Bar · 22:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/kinki-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/kinki-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "they-came-out-of-margo-filmfest-aachen-2-2026-09-26",
-   "typ": "event",
-   "titel": "They came out of Margo (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 12:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 12:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/they-came-out-of-margo-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/they-came-out-of-margo-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "filmfarsi-filmfest-aachen-2026-2026-09-26",
-   "typ": "event",
-   "titel": "Filmfarsi (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 13:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 13:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/filmfarsi-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/filmfarsi-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "der-traum-des-vaters-filmfest-aachen-202-2026-09-26",
-   "typ": "event",
-   "titel": "Der Traum des Vaters (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 15:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 15:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/der-traum-des-vaters-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/der-traum-des-vaters-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "shorts-program-restricted-movement-filmf-2026-09-26",
-   "typ": "event",
-   "titel": "Shorts program: Restricted Movement (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 15:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 15:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/shorts-program-restricted-movement-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/shorts-program-restricted-movement-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "better-go-mad-in-the-wild-filmfest-aache-2026-09-26",
-   "typ": "event",
-   "titel": "Better go Mad in the Wild (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 18:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 18:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/better-go-mad-in-the-wild-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/better-go-mad-in-the-wild-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "human-resource-filmfest-aachen-2026-2026-09-26",
-   "typ": "event",
-   "titel": "Human Resource (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 20:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/human-resource-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/human-resource-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "london-filmfest-aachen-2026-2026-09-26",
-   "typ": "event",
-   "titel": "London (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 20:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/london-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/london-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "habibi-hussein-filmfest-aachen-2026-2026-09-26",
-   "typ": "event",
-   "titel": "Habibi Hussein (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 20:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 20:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/habibi-hussein-2/",
-   "quelle": "https://rausgegangen.de/events/habibi-hussein-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "hotspring-sharkattack-ii-filmfest-aachen-2026-09-26",
-   "typ": "event",
-   "titel": "Hotspring Sharkattack II (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 22:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-26",
-   "meta": "Apollo Kino & Bar · 22:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/hotspring-sharkattack-ii-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/hotspring-sharkattack-ii-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "those-who-do-not-drown-filmfest-aachen-2-2026-09-27",
-   "typ": "event",
-   "titel": "Those who do not Drown (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 10:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-27",
-   "meta": "Apollo Kino & Bar · 10:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/those-who-do-not-drown-filmfest-aachen-2026-1/",
-   "quelle": "https://rausgegangen.de/events/those-who-do-not-drown-filmfest-aachen-2026-1/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "der-tote-winkel-der-wahrnehmung-filmfest-2026-09-27",
-   "typ": "event",
-   "titel": "Der Tote Winkel der Wahrnehmung (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 12:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-27",
-   "meta": "Apollo Kino & Bar · 12:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/der-tote-winkel-der-wahrnehmung-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/der-tote-winkel-der-wahrnehmung-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "i-grew-an-inch-when-my-father-died-filmf-2026-09-27",
-   "typ": "event",
-   "titel": "i grew an inch when my father died (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 13:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-27",
-   "meta": "Apollo Kino & Bar · 13:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/i-grew-an-inch-when-my-father-died-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/i-grew-an-inch-when-my-father-died-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "toxic-filmfest-aachen-2026-2026-09-27",
-   "typ": "event",
-   "titel": "Toxic (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 15:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-27",
-   "meta": "Apollo Kino & Bar · 15:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/toxic-filmfest-aachen-2026-0/",
-   "quelle": "https://rausgegangen.de/events/toxic-filmfest-aachen-2026-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "glueck-allein-macht-auch-nicht-wahnsinni-2026-09-27",
-   "typ": "event",
-   "titel": "Glück allein macht auch nicht wahnsinnig Weise (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 15:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-27",
-   "meta": "Apollo Kino & Bar · 15:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/gluck-allein-macht-auch-nicht-wahnsinnig-weise-filmfest-aach-0/",
-   "quelle": "https://rausgegangen.de/events/gluck-allein-macht-auch-nicht-wahnsinnig-weise-filmfest-aach-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "nothing-remains-nothing-disappears-filmf-2026-09-27",
-   "typ": "event",
-   "titel": "Nothing Remains Nothing Disappears (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 15:30 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-27",
-   "meta": "Apollo Kino & Bar · 15:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/nothing-remains-nothing-disappears-0/",
-   "quelle": "https://rausgegangen.de/events/nothing-remains-nothing-disappears-0/",
-   "hinzu": "2026-09-11"
-  },
-  {
-   "id": "ninja-motherf-ucking-destruction-filmfes-2026-09-27",
-   "typ": "event",
-   "titel": "Ninja Motherf*ucking Destruction (Filmfest Aachen 2026)",
-   "text": "Film in Apollo Kino & Bar, Beginn 17:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-27",
-   "meta": "Apollo Kino & Bar · 17:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/ninja-motherfucking-destruction-filmfest-aachen-2026-1/",
-   "quelle": "https://rausgegangen.de/events/ninja-motherfucking-destruction-filmfest-aachen-2026-1/",
-   "hinzu": "2026-09-11"
-  },
-  {
    "id": "european-outdoor-film-tour-2026-eoft-2026-12-02",
    "typ": "event",
    "titel": "European Outdoor Film Tour 2026 - EOFT",
@@ -4183,23 +2936,6 @@
    "hinzu": "2026-09-11"
   },
   {
-   "id": "fliegender-wechsel-impro-show-2026-09-26",
-   "typ": "event",
-   "titel": "Fliegender Wechsel – Impro Show",
-   "text": "In Raststätte. Beginn 20:00 Uhr.",
-   "lng": 6.0939733,
-   "lat": 50.77161,
-   "start": "2026-09-26",
-   "meta": "Raststätte · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://raststaette.org/termine/fliegender-wechsel-impro-show-2/",
-   "quelle": "https://raststaette.org/termine/fliegender-wechsel-impro-show-2/",
-   "hinzu": "2026-09-11"
-  },
-  {
    "id": "satznachvorn-poetry-slam-2026-10-02",
    "typ": "event",
    "titel": "satznachvorn | Poetry Slam",
@@ -4331,22 +3067,6 @@
    "hinzu": "2026-09-14"
   },
   {
-   "id": "hofkonzert-mit-agust-n-luna-2026-09-27",
-   "typ": "event",
-   "titel": "Hofkonzert mit Agustín Luna",
-   "text": "Konzert in Kirche St Paul, Beginn 16:00 Uhr.",
-   "lng": 6.0847,
-   "lat": 50.775,
-   "start": "2026-09-27",
-   "meta": "Kirche St Paul · 16:00",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/hofkonzert-mit-agustin-luna-0/",
-   "quelle": "https://rausgegangen.de/events/hofkonzert-mit-agustin-luna-0/",
-   "hinzu": "2026-09-14"
-  },
-  {
    "id": "die-nichten-des-alls-rocken-im-schluesse-2026-10-10",
    "typ": "event",
    "titel": "Die Nichten des Alls rocken im Schlüsselloch",
@@ -4428,22 +3148,6 @@
    ],
    "link": "https://rausgegangen.de/events/aachener-bluesnacht-2/",
    "quelle": "https://rausgegangen.de/events/aachener-bluesnacht-2/",
-   "hinzu": "2026-09-14"
-  },
-  {
-   "id": "salsa-sunday-2026-09-27",
-   "typ": "event",
-   "titel": "SALSA SUNDAY",
-   "text": "Party in Barbarossa Aachen, Beginn 19:00 Uhr.",
-   "lng": 6.0925,
-   "lat": 50.7714,
-   "start": "2026-09-27",
-   "meta": "Barbarossa Aachen · 19:00",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/salsa-sunday-27/",
-   "quelle": "https://rausgegangen.de/events/salsa-sunday-27/",
    "hinzu": "2026-09-14"
   },
   {
@@ -4640,22 +3344,6 @@
    ],
    "link": "https://rausgegangen.de/events/joscho-stephans-transatlantic-guitar-trio-0/",
    "quelle": "https://rausgegangen.de/events/joscho-stephans-transatlantic-guitar-trio-0/",
-   "hinzu": "2026-09-16"
-  },
-  {
-   "id": "bar-cantona-birthday-party-2026-09-26",
-   "typ": "event",
-   "titel": "Bar Cantona Birthday Party",
-   "text": "Party in Musikbunker Aachen, Beginn 23:00 Uhr.",
-   "lng": 6.1035274,
-   "lat": 50.7672224,
-   "start": "2026-09-26",
-   "meta": "Musikbunker Aachen · 23:00",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/bar-cantona-birthday-party-0/",
-   "quelle": "https://rausgegangen.de/events/bar-cantona-birthday-party-0/",
    "hinzu": "2026-09-16"
   },
   {
@@ -4902,293 +3590,6 @@
    ],
    "link": "https://rausgegangen.de/events/duo-stiehlerlucaciu-tour-2027-0/",
    "quelle": "https://rausgegangen.de/events/duo-stiehlerlucaciu-tour-2027-0/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "klassikerperlen-2026-09-28",
-   "typ": "event",
-   "titel": "Klassikerperlen",
-   "text": "Film in Apollo Kino & Bar, Beginn 20:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-28",
-   "meta": "Apollo Kino & Bar · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/klassikerperlen-38/",
-   "quelle": "https://rausgegangen.de/events/klassikerperlen-38/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "filmfest-aachen-2026-2026-09-23",
-   "typ": "event",
-   "titel": "Filmfest Aachen 2026.",
-   "text": "In Apollo. Beginn 20:00 Uhr.",
-   "lng": 6.078955,
-   "lat": 50.7806829,
-   "start": "2026-09-23",
-   "ende": "2026-09-27",
-   "meta": "Apollo · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/filmfest-aachen-2026/",
-   "quelle": "https://aachen-kalender.de/event/filmfest-aachen-2026/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "dialog-auf-dem-wochenmarkt-oberbuergerme-2026-09-24",
-   "typ": "event",
-   "titel": "Dialog auf dem Wochenmarkt: Oberbürgermeister lädt zum Austausch ein.",
-   "text": "In Elisenbrunnen. Beginn 08:00 Uhr.",
-   "lng": 6.0838,
-   "lat": 50.776,
-   "start": "2026-09-24",
-   "meta": "Elisenbrunnen · 08:00",
-   "tags": [
-    "kultur",
-    "musik",
-    "fest"
-   ],
-   "link": "https://aachen-kalender.de/event/dialog-auf-dem-wochenmarkt-oberbuergermeister-laedt-zum-austausch-ein/",
-   "quelle": "https://aachen-kalender.de/event/dialog-auf-dem-wochenmarkt-oberbuergermeister-laedt-zum-austausch-ein/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "altstadtfuehrung-2026-09-24",
-   "typ": "event",
-   "titel": "„Altstadtführung“.",
-   "text": "In Tourist Info, Elisenbrunnen. Beginn 14:00 Uhr.",
-   "lng": 6.0871,
-   "lat": 50.7747,
-   "start": "2026-09-24",
-   "meta": "Tourist Info, Elisenbrunnen · 14:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-09-24/",
-   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-09-24/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "suermondt-kunst-treff-licht-und-schatten-2026-09-24",
-   "typ": "event",
-   "titel": "Suermondt-Kunst-Treff. „Licht und Schatten“.",
-   "text": "In Suermondt-Ludwig-Museum. Beginn 14:30 Uhr.",
-   "lng": 6.0905,
-   "lat": 50.7712,
-   "start": "2026-09-24",
-   "meta": "Suermondt-Ludwig-Museum · 14:30",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/suermondt-kunst-treff-licht-und-schatten/",
-   "quelle": "https://aachen-kalender.de/event/suermondt-kunst-treff-licht-und-schatten/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "vhs-aachen-45-aachener-nachkriegsarchite-2026-09-24",
-   "typ": "event",
-   "titel": "vhs Aachen. „45 + Aachener Nachkriegsarchitektur“.",
-   "text": "In Elisenbrunnen, Rotunde. Beginn 15:30 Uhr.",
-   "lng": 6.0871,
-   "lat": 50.7747,
-   "start": "2026-09-24",
-   "meta": "Elisenbrunnen, Rotunde · 15:30",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/vhs-aachen-45-aachener-nachkriegsarchitektur/",
-   "quelle": "https://aachen-kalender.de/event/vhs-aachen-45-aachener-nachkriegsarchitektur/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "museumsclub-nebenan-deine-ideen-deine-ku-2026-09-24",
-   "typ": "event",
-   "titel": "„Museumsclub – Nebenan! Deine Ideen. Deine Kunst. Dein Club“.",
-   "text": "In Ludwig Forum. Beginn 16:30 Uhr.",
-   "lng": 6.1017334,
-   "lat": 50.7811145,
-   "start": "2026-09-24",
-   "meta": "Ludwig Forum · 16:30",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/museumsclub-nebenan-deine-ideen-deine-kunst-dein-club/2026-09-24/",
-   "quelle": "https://aachen-kalender.de/event/museumsclub-nebenan-deine-ideen-deine-kunst-dein-club/2026-09-24/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "philosophischer-salon-auf-der-burg-prof--2026-09-24",
-   "typ": "event",
-   "titel": "Philosophischer Salon auf der Burg. Prof. Dr. Alfred Hirsch. „Menschenrechte der Anderen“.",
-   "text": "In Burg Frankenberg. Beginn 19:00 Uhr.",
-   "lng": 6.1038202,
-   "lat": 50.7678212,
-   "start": "2026-09-24",
-   "meta": "Burg Frankenberg · 19:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/philosophischer-salon-auf-der-burg-prof-dr-alfred-hirsch-menschenrechte-der-anderen/",
-   "quelle": "https://aachen-kalender.de/event/philosophischer-salon-auf-der-burg-prof-dr-alfred-hirsch-menschenrechte-der-anderen/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "jazzotic-bigband-herbstkonzert-2026-09-24",
-   "typ": "event",
-   "titel": "Jazzotic Bigband Herbstkonzert.",
-   "text": "In Saalbau Rothe Erde. Beginn 19:30 Uhr.",
-   "lng": 6.1211,
-   "lat": 50.7757,
-   "start": "2026-09-24",
-   "meta": "Saalbau Rothe Erde · 19:30",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/jazzotic-bigband-herbstkonzert/",
-   "quelle": "https://aachen-kalender.de/event/jazzotic-bigband-herbstkonzert/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "extrawurst-komoedie-von-dietmar-jacobs-u-2026-09-24",
-   "typ": "event",
-   "titel": "„Extrawurst“. Komödie von Dietmar Jacobs und Moritz Netenjakob.",
-   "text": "In Grenzlandtheater. Beginn 20:00 Uhr.",
-   "lng": 6.0846,
-   "lat": 50.7768,
-   "start": "2026-09-24",
-   "meta": "Grenzlandtheater · 20:00",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/extrawurst-komoedie-von-dietmar-jacobs-und-moritz-netenjakob-8/2026-09-24/",
-   "quelle": "https://aachen-kalender.de/event/extrawurst-komoedie-von-dietmar-jacobs-und-moritz-netenjakob-8/2026-09-24/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "jazzmetropole-euregio-eu-jazz-real-book--2026-09-24",
-   "typ": "event",
-   "titel": "Jazzmetropole Euregio. „EU Jazz – Real Book Live!“",
-   "text": "In Klangbrücke, Altes Kurhaus. Beginn 20:00 Uhr.",
-   "lng": 6.0888792,
-   "lat": 50.7769983,
-   "start": "2026-09-24",
-   "meta": "Klangbrücke, Altes Kurhaus · 20:00",
-   "tags": [
-    "musik",
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/jazzmetropole-euregio-eu-jazz-real-bool-live/",
-   "quelle": "https://aachen-kalender.de/event/jazzmetropole-euregio-eu-jazz-real-bool-live/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "gude-leude-gude-leude-vs-ki-2026-09-24",
-   "typ": "event",
-   "titel": "Gude Leude. „Gude Leude vs. KI“.",
-   "text": "In Talbahnhof. Beginn 20:00 Uhr.",
-   "lng": 6.0847,
-   "lat": 50.775,
-   "start": "2026-09-24",
-   "meta": "Talbahnhof · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/gude-leude-gude-leude-vs-ki/",
-   "quelle": "https://aachen-kalender.de/event/gude-leude-gude-leude-vs-ki/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "vhs-aachen-zur-debatte-forum-fuer-politi-2026-09-25",
-   "typ": "event",
-   "titel": "vhs Aachen. „Zur Debatte. Forum für politische Meinung“.",
-   "text": "In Int. Zeitungsmuseum (IZM). Beginn 10:30 Uhr.",
-   "lng": 6.0824,
-   "lat": 50.7758,
-   "start": "2026-09-25",
-   "meta": "Int. Zeitungsmuseum (IZM) · 10:30",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/vhs-aachen-zur-debatte-forum-fuer-politische-meinung/",
-   "quelle": "https://aachen-kalender.de/event/vhs-aachen-zur-debatte-forum-fuer-politische-meinung/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "altstadtfuehrung-2026-09-25",
-   "typ": "event",
-   "titel": "„Altstadtführung“.",
-   "text": "In Tourist Info, Elisenbrunnen. Beginn 14:00 Uhr.",
-   "lng": 6.0871,
-   "lat": 50.7747,
-   "start": "2026-09-25",
-   "meta": "Tourist Info, Elisenbrunnen · 14:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-09-25/",
-   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-09-25/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "deutsch-franzoesisches-keramikcaf-2026-09-25",
-   "typ": "event",
-   "titel": "Deutsch-französisches Keramikcafé.",
-   "text": "In Farbenfleck Aachen. Beginn 16:00 Uhr.",
-   "lng": 6.0864597,
-   "lat": 50.7685241,
-   "start": "2026-09-25",
-   "meta": "Farbenfleck Aachen · 16:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/deutsch-franzoesisches-keramikcafe/",
-   "quelle": "https://aachen-kalender.de/event/deutsch-franzoesisches-keramikcafe/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "abendbummel-2026-09-25",
-   "typ": "event",
-   "titel": "Abendbummel",
-   "text": "In Tourist Info, Elisenbrunnen. Beginn 18:00 Uhr.",
-   "lng": 6.0871,
-   "lat": 50.7747,
-   "start": "2026-09-25",
-   "meta": "Tourist Info, Elisenbrunnen · 18:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/abendbummel-43/2026-09-25/",
-   "quelle": "https://aachen-kalender.de/event/abendbummel-43/2026-09-25/",
-   "hinzu": "2026-09-23"
-  },
-  {
-   "id": "lucy-4-6-milliarden-jahre-stueck-von-gwe-2026-09-25",
-   "typ": "event",
-   "titel": "„Lucy (4,6 Milliarden Jahre)“. Stück von Gwendoline Soublin. Premiere.",
-   "text": "In Theater Aachen. Beginn 20:00 Uhr.",
-   "lng": 6.087146,
-   "lat": 50.7725403,
-   "start": "2026-09-25",
-   "meta": "Theater Aachen · 20:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/lucy-46-milliarden-jahre-stueck-von-gwendoline-soublin-premiere/",
-   "quelle": "https://aachen-kalender.de/event/lucy-46-milliarden-jahre-stueck-von-gwendoline-soublin-premiere/",
    "hinzu": "2026-09-23"
   },
   {
@@ -5717,22 +4118,6 @@
    "hinzu": "2026-09-30"
   },
   {
-   "id": "karaoke-2026-09-30",
-   "typ": "event",
-   "titel": "KARAOKE",
-   "text": "Party in Barbarossa Aachen, Beginn 20:00 Uhr.",
-   "lng": 6.0925,
-   "lat": 50.7714,
-   "start": "2026-09-30",
-   "meta": "Barbarossa Aachen · 20:00",
-   "tags": [
-    "musik"
-   ],
-   "link": "https://rausgegangen.de/events/karaoke-3393/",
-   "quelle": "https://rausgegangen.de/events/karaoke-3393/",
-   "hinzu": "2026-09-30"
-  },
-  {
    "id": "salsa-sunday-2026-10-04",
    "typ": "event",
    "titel": "SALSA SUNDAY",
@@ -5763,22 +4148,6 @@
    ],
    "link": "https://rausgegangen.de/events/fahrradrave-aachen-0/",
    "quelle": "https://rausgegangen.de/events/fahrradrave-aachen-0/",
-   "hinzu": "2026-09-30"
-  },
-  {
-   "id": "architekturfuehrung-im-couven-museum-2026-09-30",
-   "typ": "event",
-   "titel": "Architekturführung im Couven Museum",
-   "text": "Ausstellung in Couven Museum, Beginn 11:00 Uhr.",
-   "lng": 6.0849,
-   "lat": 50.7761,
-   "start": "2026-09-30",
-   "meta": "Couven Museum · 11:00",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://rausgegangen.de/events/architekturfuhrung-im-couven-museum-0/",
-   "quelle": "https://rausgegangen.de/events/architekturfuhrung-im-couven-museum-0/",
    "hinzu": "2026-09-30"
   },
   {
@@ -5908,22 +4277,6 @@
    ],
    "link": "https://rausgegangen.de/events/karrieretag-aachen-3/",
    "quelle": "https://rausgegangen.de/events/karrieretag-aachen-3/",
-   "hinzu": "2026-09-30"
-  },
-  {
-   "id": "extrawurst-2026-09-30",
-   "typ": "event",
-   "titel": "Extrawurst",
-   "text": "Bühne in Grenzlandtheater, Beginn 20:00 Uhr.",
-   "lng": 6.0846,
-   "lat": 50.7768,
-   "start": "2026-09-30",
-   "meta": "Grenzlandtheater · 20:00",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://rausgegangen.de/events/extrawurst-550/",
-   "quelle": "https://rausgegangen.de/events/extrawurst-550/",
    "hinzu": "2026-09-30"
   },
   {
@@ -7810,104 +6163,6 @@
    ],
    "link": "https://musikbunkeraachen.bigcartel.com/product/jamaram-meets-jahcoustix-24042027",
    "quelle": "https://musikbunkeraachen.bigcartel.com/product/jamaram-meets-jahcoustix-24042027",
-   "hinzu": "2026-09-30"
-  },
-  {
-   "id": "kunst-am-vormittag-alles-couven-oder-was-2026-09-30",
-   "typ": "event",
-   "titel": "Kunst am Vormittag. „Alles Couven oder was?“",
-   "text": "In Couven Museum. Beginn 11:00 Uhr.",
-   "lng": 6.0849,
-   "lat": 50.7761,
-   "start": "2026-09-30",
-   "meta": "Couven Museum · 11:00",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/kunst-am-vormittag-alles-couven-oder-was/",
-   "quelle": "https://aachen-kalender.de/event/kunst-am-vormittag-alles-couven-oder-was/",
-   "hinzu": "2026-09-30"
-  },
-  {
-   "id": "altstadtfuehrung-2026-09-30",
-   "typ": "event",
-   "titel": "„Altstadtführung“.",
-   "text": "In Tourist Info, Elisenbrunnen. Beginn 14:00 Uhr.",
-   "lng": 6.0871,
-   "lat": 50.7747,
-   "start": "2026-09-30",
-   "meta": "Tourist Info, Elisenbrunnen · 14:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-09-30/",
-   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-09-30/",
-   "hinzu": "2026-09-30"
-  },
-  {
-   "id": "entdeckerstunden-mit-denise-und-sabine-2026-09-30",
-   "typ": "event",
-   "titel": "Entdeckerstunden mit Denise und Sabine.",
-   "text": "In Mayersche Buchhandlung. Beginn 16:30 Uhr.",
-   "lng": 6.0865,
-   "lat": 50.7751,
-   "start": "2026-09-30",
-   "meta": "Mayersche Buchhandlung · 16:30",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-28/2026-09-30/",
-   "quelle": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-28/2026-09-30/",
-   "hinzu": "2026-09-30"
-  },
-  {
-   "id": "ausverkauft-dr-angela-merkel-freiheit-2026-09-30",
-   "typ": "event",
-   "titel": "AUSVERKAUFT. Dr. Angela Merkel. „Freiheit“.",
-   "text": "In Kurhaus Aachen. Beginn 19:00 Uhr.",
-   "lng": 6.0888792,
-   "lat": 50.7769983,
-   "start": "2026-09-30",
-   "meta": "Kurhaus Aachen · 19:00",
-   "tags": [
-    "kultur",
-    "musik"
-   ],
-   "link": "https://aachen-kalender.de/event/dr-angela-merkel-freiheit/",
-   "quelle": "https://aachen-kalender.de/event/dr-angela-merkel-freiheit/",
-   "hinzu": "2026-09-30"
-  },
-  {
-   "id": "felix-koltermann-25-jahre-9-11-ein-bildg-2026-09-30",
-   "typ": "event",
-   "titel": "Felix Koltermann. „25 Jahre 9/11 – Ein bildgewaltiges Medienereignis“.",
-   "text": "In Int. Zeitungsmuseum (IZM). Beginn 19:00 Uhr.",
-   "lng": 6.0824,
-   "lat": 50.7758,
-   "start": "2026-09-30",
-   "meta": "Int. Zeitungsmuseum (IZM) · 19:00",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/felix-koltermann-25-jahre-9-11-ein-bildgewaltiges-medienereignis/",
-   "quelle": "https://aachen-kalender.de/event/felix-koltermann-25-jahre-9-11-ein-bildgewaltiges-medienereignis/",
-   "hinzu": "2026-09-30"
-  },
-  {
-   "id": "extrawurst-komoedie-von-dietmar-jacobs-u-2026-09-30",
-   "typ": "event",
-   "titel": "„Extrawurst“. Komödie von Dietmar Jacobs und Moritz Netenjakob.",
-   "text": "In Grenzlandtheater. Beginn 20:00 Uhr.",
-   "lng": 6.0846,
-   "lat": 50.7768,
-   "start": "2026-09-30",
-   "meta": "Grenzlandtheater · 20:00",
-   "tags": [
-    "kultur"
-   ],
-   "link": "https://aachen-kalender.de/event/extrawurst-komoedie-von-dietmar-jacobs-und-moritz-netenjakob-9/2026-09-30/",
-   "quelle": "https://aachen-kalender.de/event/extrawurst-komoedie-von-dietmar-jacobs-und-moritz-netenjakob-9/2026-09-30/",
    "hinzu": "2026-09-30"
   },
   {
@@ -19806,6 +18061,687 @@
    "link": "https://raststaette.org/termine/sync-synthesizer-jam-48-2/2027-02-03/",
    "quelle": "https://raststaette.org/termine/sync-synthesizer-jam-48-2/2027-02-03/",
    "hinzu": "2026-12-23"
+  },
+  {
+   "id": "kk-centre-charlemagne-2-5-km-industriegeschiche-die-juelicher--2027-02-08",
+   "typ": "event",
+   "titel": "2,5 km Industriegeschiche. Die Jülicher Straße",
+   "text": "Führung.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2027-02-08",
+   "meta": "Centre Charlemagne",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-02-08/",
+   "quelle": "https://centre-charlemagne.eu/termin/25-km-industriegeschiche-die-juelicher-strasse-11/2027-02-08/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "karaoke-2026-12-30",
+   "typ": "event",
+   "titel": "KARAOKE",
+   "text": "Party in Barbarossa Aachen, Beginn 20:00 Uhr.",
+   "lng": 6.0925,
+   "lat": 50.7714,
+   "start": "2026-12-30",
+   "meta": "Barbarossa Aachen · 20:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/karaoke-3406/",
+   "quelle": "https://rausgegangen.de/events/karaoke-3406/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "salsa-sunday-2027-01-03",
+   "typ": "event",
+   "titel": "SALSA SUNDAY",
+   "text": "Party in Barbarossa Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.0925,
+   "lat": 50.7714,
+   "start": "2027-01-03",
+   "meta": "Barbarossa Aachen · 19:00",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/salsa-sunday-32/",
+   "quelle": "https://rausgegangen.de/events/salsa-sunday-32/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "die-cs-rd-sfuerstin-2026-12-31",
+   "typ": "event",
+   "titel": "Die Csárdásfürstin",
+   "text": "Bühne in Theater Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-31",
+   "meta": "Theater Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/die-csardasfurstin-98/",
+   "quelle": "https://rausgegangen.de/events/die-csardasfurstin-98/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "don-carlo-2027-01-02",
+   "typ": "event",
+   "titel": "Don Carlo",
+   "text": "Bühne in Theater Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2027-01-02",
+   "meta": "Theater Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/don-carlo-128/",
+   "quelle": "https://rausgegangen.de/events/don-carlo-128/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "am-lie-musical-basierend-auf-dem-film-di-2027-01-02",
+   "typ": "event",
+   "titel": "Amélie Musical basierend auf dem Film \"Die fabelhafte Welt der Amélie\"",
+   "text": "Bühne in Grenzlandtheater, Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2027-01-02",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/amelie-musical-basierend-auf-dem-film-die-fabelhafte-welt-de-31/",
+   "quelle": "https://rausgegangen.de/events/amelie-musical-basierend-auf-dem-film-die-fabelhafte-welt-de-31/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "biedermann-und-die-brandstifter-2027-01-09",
+   "typ": "event",
+   "titel": "Biedermann und die Brandstifter",
+   "text": "Bühne in Theater Aachen, Beginn 20:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2027-01-09",
+   "meta": "Theater Aachen · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/biedermann-und-die-brandstifter-197/",
+   "quelle": "https://rausgegangen.de/events/biedermann-und-die-brandstifter-197/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "l-elisir-d-amore-der-liebestrank-2027-01-22",
+   "typ": "event",
+   "titel": "L’elisir d’amore - Der Liebestrank",
+   "text": "Bühne in Theater Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2027-01-22",
+   "meta": "Theater Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/lelisir-damore-der-liebestrank-18/",
+   "quelle": "https://rausgegangen.de/events/lelisir-damore-der-liebestrank-18/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "tischlein-deck-dich-2027-01-24",
+   "typ": "event",
+   "titel": "Tischlein deck dich",
+   "text": "Bühne in Theater Aachen, Beginn 17:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2027-01-24",
+   "meta": "Theater Aachen · 17:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/tischlein-deck-dich-25/",
+   "quelle": "https://rausgegangen.de/events/tischlein-deck-dich-25/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "inventions-of-love-briefe-an-die-liebe-2027-02-14",
+   "typ": "event",
+   "titel": "Inventions of Love – Briefe an die Liebe",
+   "text": "Bühne in Grenzlandtheater, Beginn 15:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2027-02-14",
+   "meta": "Grenzlandtheater · 15:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/inventions-of-love-briefe-an-die-liebe-2/",
+   "quelle": "https://rausgegangen.de/events/inventions-of-love-briefe-an-die-liebe-2/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "gina-glinda-die-prickelnde-jahresabschlu-2026-12-30",
+   "typ": "event",
+   "titel": "Gina & Glinda - Die prickelnde Jahresabschluss-Show",
+   "text": "Show in Grenzlandtheater, Beginn 20:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-12-30",
+   "meta": "Grenzlandtheater · 20:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/gina-glinda-die-prickelnde-jahresabschluss-show-3/",
+   "quelle": "https://rausgegangen.de/events/gina-glinda-die-prickelnde-jahresabschluss-show-3/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "fabi-rommel-von-vorn-2027-11-27",
+   "typ": "event",
+   "titel": "Fabi Rommel | \"Von Vorn\"",
+   "text": "Show in Eurogress Aachen, Beginn 19:00 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2027-11-27",
+   "meta": "Eurogress Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/fabi-rommel-von-vorn-7/",
+   "quelle": "https://rausgegangen.de/events/fabi-rommel-von-vorn-7/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "onkel-fisch-blickt-zurueck-der-satirisch-2026-12-28",
+   "typ": "event",
+   "titel": "ONKEL FISCH blickt zurück – der satirische Jahresrückblick 2027",
+   "text": "Show in Franz Aachen, Beginn 20:00 Uhr.",
+   "lng": 6.0864597,
+   "lat": 50.7685241,
+   "start": "2026-12-28",
+   "meta": "Franz Aachen · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/onkel-fisch-blickt-zuruck-der-satirische-jahresruckblick-202-1/",
+   "quelle": "https://rausgegangen.de/events/onkel-fisch-blickt-zuruck-der-satirische-jahresruckblick-202-1/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "einfach-sein-dr-leon-windscheid-2027-11-26",
+   "typ": "event",
+   "titel": "Einfach sein - Dr. Leon Windscheid",
+   "text": "Lesung & Comedy in Eurogress Aachen, Beginn 20:00 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2027-11-26",
+   "meta": "Eurogress Aachen · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/einfach-sein-dr-leon-windscheid-56/",
+   "quelle": "https://rausgegangen.de/events/einfach-sein-dr-leon-windscheid-56/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "quiz-schnitzeljagd-aachen-2026-12-30",
+   "typ": "event",
+   "titel": "Quiz-Schnitzeljagd Aachen",
+   "text": "Aktiv & Kreativ in Katschhof Aachen, Beginn 11:00 Uhr.",
+   "lng": 6.0847,
+   "lat": 50.775,
+   "start": "2026-12-30",
+   "meta": "Katschhof Aachen · 11:00",
+   "tags": [
+    "familie",
+    "musik"
+   ],
+   "link": "https://rausgegangen.de/events/quiz-schnitzeljagd-aachen-15/",
+   "quelle": "https://rausgegangen.de/events/quiz-schnitzeljagd-aachen-15/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "das-klugscheisserchen-2026-12-30",
+   "typ": "event",
+   "titel": "Das Klugscheißerchen",
+   "text": "Für Kinder in Grenzlandtheater, Beginn 17:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-12-30",
+   "meta": "Grenzlandtheater · 17:00",
+   "tags": [
+    "familie",
+    "kultur"
+   ],
+   "link": "https://rausgegangen.de/events/das-klugscheierchen-38/",
+   "quelle": "https://rausgegangen.de/events/das-klugscheierchen-38/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "lass-ma-karneval-tanzen-2027-02-06",
+   "typ": "event",
+   "titel": "Lass ma「karneval」tanzen",
+   "text": "Konzert im Musikbunker.",
+   "lng": 6.1035274,
+   "lat": 50.7672224,
+   "start": "2027-02-06",
+   "meta": "Musikbunker",
+   "tags": [
+    "musik"
+   ],
+   "link": "https://musikbunkeraachen.bigcartel.com/product/lass-makarnevaltanzen-06022027",
+   "quelle": "https://musikbunkeraachen.bigcartel.com/product/lass-makarnevaltanzen-06022027",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "mittelalter-zeitreise-im-schaukasten-fue-2026-12-30",
+   "typ": "event",
+   "titel": "„Mittelalter-Zeitreise im Schaukasten“. Für Kids ab Grundschulalter.",
+   "text": "In Centre Charlemagne. Beginn 10:30 Uhr.",
+   "lng": 6.0836,
+   "lat": 50.7757,
+   "start": "2026-12-30",
+   "meta": "Centre Charlemagne · 10:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/mittelalter-zeitreise-im-schaukasten-fuer-kids-ab-grundschulalter/",
+   "quelle": "https://aachen-kalender.de/event/mittelalter-zeitreise-im-schaukasten-fuer-kids-ab-grundschulalter/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "kunst-am-vormittag-oeffentliche-fuehrung-2026-12-30",
+   "typ": "event",
+   "titel": "Kunst am Vormittag – Öffentliche Führung. „Symbole, Stories, Schutzpatrone – Zur Bildsprac",
+   "text": "In Suermondt-Ludwig-Museum. Beginn 11:00 Uhr.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2026-12-30",
+   "meta": "Suermondt-Ludwig-Museum · 11:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/kunst-am-vormittag-oeffentliche-fuehrung-symbole-stories-schutzpatrone-zur-bildsprache-mittelalterlicher-heiligen/",
+   "quelle": "https://aachen-kalender.de/event/kunst-am-vormittag-oeffentliche-fuehrung-symbole-stories-schutzpatrone-zur-bildsprache-mittelalterlicher-heiligen/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "puppentheater-rabe-socke-alles-weihnacht-2026-12-30",
+   "typ": "event",
+   "titel": "Puppentheater. „Rabe Socke – Alles Weihnachten“.",
+   "text": "In Altes Kurhaus. Beginn 11:00 Uhr.",
+   "lng": 6.0888792,
+   "lat": 50.7769983,
+   "start": "2026-12-30",
+   "meta": "Altes Kurhaus · 11:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/puppentheater-rabe-socke-alles-weihnachten/2026-12-30/1/",
+   "quelle": "https://aachen-kalender.de/event/puppentheater-rabe-socke-alles-weihnachten/2026-12-30/1/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "altstadtfuehrung-2026-12-30",
+   "typ": "event",
+   "titel": "„Altstadtführung“.",
+   "text": "In Tourist Info, Elisenbrunnen. Beginn 14:00 Uhr.",
+   "lng": 6.0871,
+   "lat": 50.7747,
+   "start": "2026-12-30",
+   "meta": "Tourist Info, Elisenbrunnen · 14:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-12-30/",
+   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-322/2026-12-30/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "aladin-das-musical-2026-12-30",
+   "typ": "event",
+   "titel": "Aladin – das Musical.",
+   "text": "In Eurogress Aachen. Beginn 16:00 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2026-12-30",
+   "meta": "Eurogress Aachen · 16:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/aladin-das-musical/",
+   "quelle": "https://aachen-kalender.de/event/aladin-das-musical/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "entdeckerstunden-mit-denise-und-sabine-2026-12-30",
+   "typ": "event",
+   "titel": "Entdeckerstunden mit Denise und Sabine.",
+   "text": "In Mayersche Buchhandlung. Beginn 16:30 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2026-12-30",
+   "meta": "Mayersche Buchhandlung · 16:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-35/2026-12-30/",
+   "quelle": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-35/2026-12-30/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "maria-stuart-stueck-von-friedrich-schill-2026-12-30",
+   "typ": "event",
+   "titel": "„Maria Stuart“. Stück von Friedrich Schiller.",
+   "text": "In Theater Aachen. Beginn 19:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-30",
+   "meta": "Theater Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/maria-stuart-stueck-von-friedrich-schiller-4/2026-12-30/",
+   "quelle": "https://aachen-kalender.de/event/maria-stuart-stueck-von-friedrich-schiller-4/2026-12-30/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "altstadtfuehrung-2026-12-31",
+   "typ": "event",
+   "titel": "Altstadtführung",
+   "text": "In Tourist Info, Elisenbrunnen. Beginn 11:00 Uhr.",
+   "lng": 6.0871,
+   "lat": 50.7747,
+   "start": "2026-12-31",
+   "meta": "Tourist Info, Elisenbrunnen · 11:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/altstadtfuehrung-320-2/2026-12-31/",
+   "quelle": "https://aachen-kalender.de/event/altstadtfuehrung-320-2/2026-12-31/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "gina-glinda-die-prickelnde-jahresabschlu-2026-12-31",
+   "typ": "event",
+   "titel": "Gina & Glinda. „Die prickelnde Jahresabschluss-Show“. AUSVERKAUFT!",
+   "text": "In Grenzlandtheater. Beginn 17:00 Uhr.",
+   "lng": 6.0846,
+   "lat": 50.7768,
+   "start": "2026-12-31",
+   "meta": "Grenzlandtheater · 17:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/gina-glinda-die-prickelnde-jahresabschluss-show-2/2026-12-31/1/",
+   "quelle": "https://aachen-kalender.de/event/gina-glinda-die-prickelnde-jahresabschluss-show-2/2026-12-31/1/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "die-cs-rd-sfuerstin-operette-in-drei-akt-2026-12-31",
+   "typ": "event",
+   "titel": "„Die Csárdásfürstin“. Operette in drei Akten von Emmerich Kálmán.",
+   "text": "In Theater Aachen. Beginn 19:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-31",
+   "meta": "Theater Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/die-csardasfuerstin-operette-in-drei-akten-von-emmerich-kalman/2026-12-31/",
+   "quelle": "https://aachen-kalender.de/event/die-csardasfuerstin-operette-in-drei-akten-von-emmerich-kalman/2026-12-31/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "silvesterparty-mit-stereo-freedom-2026-12-31",
+   "typ": "event",
+   "titel": "Silvesterparty mit Stereo Freedom.",
+   "text": "In Franz. Beginn 20:00 Uhr.",
+   "lng": 6.0864597,
+   "lat": 50.7685241,
+   "start": "2026-12-31",
+   "meta": "Franz · 20:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/silvesterparty-mit-stereo-freedom/",
+   "quelle": "https://aachen-kalender.de/event/silvesterparty-mit-stereo-freedom/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "silvester-orgelkonzert-mit-klaus-van-den-2026-12-31",
+   "typ": "event",
+   "titel": "Silvester-Orgelkonzert mit Klaus van den Kerkhoff.",
+   "text": "In Annakirche. Beginn 22:00 Uhr.",
+   "lng": 6.0847,
+   "lat": 50.775,
+   "start": "2026-12-31",
+   "meta": "Annakirche · 22:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/silvester-orgelkonzert-mit-klaus-van-den-kerkhoff-2/",
+   "quelle": "https://aachen-kalender.de/event/silvester-orgelkonzert-mit-klaus-van-den-kerkhoff-2/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "beats-bubbles-2026-12-31",
+   "typ": "event",
+   "titel": "Beats & Bubbles.",
+   "text": "In Theater Aachen. Beginn 22:30 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2026-12-31",
+   "meta": "Theater Aachen · 22:30",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/beats-bubbles/",
+   "quelle": "https://aachen-kalender.de/event/beats-bubbles/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "auf-entdeckungstour-ins-neue-jahr-kinder-2027-01-01",
+   "typ": "event",
+   "titel": "„Auf Entdeckungstour ins neue Jahr!“ Kinderrallye.",
+   "text": "In Couven Museum. Beginn 10:00 Uhr.",
+   "lng": 6.0849,
+   "lat": 50.7761,
+   "start": "2027-01-01",
+   "meta": "Couven Museum · 10:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/auf-entdeckungstour-ins-neue-jahr-kinderrallye/",
+   "quelle": "https://aachen-kalender.de/event/auf-entdeckungstour-ins-neue-jahr-kinderrallye/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "art-n-schutz-orchester-neujahrskonzert-2027-01-01",
+   "typ": "event",
+   "titel": "Art’n Schutz Orchester. „Neujahrskonzert“.",
+   "text": "In Ludwig Forum. Beginn 18:00 Uhr.",
+   "lng": 6.1017334,
+   "lat": 50.7811145,
+   "start": "2027-01-01",
+   "meta": "Ludwig Forum · 18:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/artn-schutz-orchesters-neujahrskonzert/",
+   "quelle": "https://aachen-kalender.de/event/artn-schutz-orchesters-neujahrskonzert/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "sinfonieorchester-aachen-neujahrskonzert-2027-01-01",
+   "typ": "event",
+   "titel": "Sinfonieorchester Aachen. „Neujahrskonzert“.",
+   "text": "In Eurogress Aachen. Beginn 18:00 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2027-01-01",
+   "meta": "Eurogress Aachen · 18:00",
+   "tags": [
+    "musik",
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/sinfonieorchester-aachen-neujahrskonzert/",
+   "quelle": "https://aachen-kalender.de/event/sinfonieorchester-aachen-neujahrskonzert/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "robert-betz-was-dir-dein-koerper-sagen-w-2027-01-01",
+   "typ": "event",
+   "titel": "Robert Betz. „Was dir dein Körper sagen will!“.",
+   "text": "In Eurogress Aachen. Beginn 19:30 Uhr.",
+   "lng": 6.0918663,
+   "lat": 50.7820937,
+   "start": "2027-01-01",
+   "meta": "Eurogress Aachen · 19:30",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/robert-betz-was-dir-dein-koerper-sagen-will/",
+   "quelle": "https://aachen-kalender.de/event/robert-betz-was-dir-dein-koerper-sagen-will/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "ohrenkino-mit-dem-helene-weber-haus-2027-01-02",
+   "typ": "event",
+   "titel": "„Ohrenkino mit dem Helene-Weber-Haus“.",
+   "text": "In Mayersche Buchhandlung. Beginn 11:00 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2027-01-02",
+   "meta": "Mayersche Buchhandlung · 11:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/ohrenkino-mit-dem-helene-weber-haus-16/2027-01-02/1/",
+   "quelle": "https://aachen-kalender.de/event/ohrenkino-mit-dem-helene-weber-haus-16/2027-01-02/1/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "farbenklecks-und-bluetenpracht-fuer-fami-2027-01-02",
+   "typ": "event",
+   "titel": "„Farbenklecks und Blütenpracht“. Für Familien mit Kindern im Grundschulalter.",
+   "text": "In Suermondt-Ludwig-Museum. Beginn 14:00 Uhr.",
+   "lng": 6.0905,
+   "lat": 50.7712,
+   "start": "2027-01-02",
+   "meta": "Suermondt-Ludwig-Museum · 14:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/farbenklecks-und-bluetenpracht-fuer-familien-mit-kindern-im-grundschulalter/",
+   "quelle": "https://aachen-kalender.de/event/farbenklecks-und-bluetenpracht-fuer-familien-mit-kindern-im-grundschulalter/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "sibylle-reuss-aachen-in-der-franzosenzei-2027-01-02",
+   "typ": "event",
+   "titel": "Sibylle Reuß. „Aachen in der Franzosenzeit“.",
+   "text": "In Centre Charlemagne. Beginn 14:00 Uhr.",
+   "lng": 6.0864597,
+   "lat": 50.7685241,
+   "start": "2027-01-02",
+   "meta": "Centre Charlemagne · 14:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/sibylle-reuss-aachen-in-der-franzosenzeit-4/",
+   "quelle": "https://aachen-kalender.de/event/sibylle-reuss-aachen-in-der-franzosenzeit-4/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "momo-ausverkauft-2027-01-02",
+   "typ": "event",
+   "titel": "„Momo“. AUSVERKAUFT!",
+   "text": "In Das Da Theater. Beginn 14:30 Uhr.",
+   "lng": 6.1123358,
+   "lat": 50.7899205,
+   "start": "2027-01-02",
+   "meta": "Das Da Theater · 14:30",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/momo-2/2027-01-02/",
+   "quelle": "https://aachen-kalender.de/event/momo-2/2027-01-02/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "entdeckerstunden-mit-denise-und-sabine-2027-01-02",
+   "typ": "event",
+   "titel": "Entdeckerstunden mit Denise und Sabine.",
+   "text": "In Mayersche Buchhandlung. Beginn 15:00 Uhr.",
+   "lng": 6.0865,
+   "lat": 50.7751,
+   "start": "2027-01-02",
+   "meta": "Mayersche Buchhandlung · 15:00",
+   "tags": [
+    "kultur"
+   ],
+   "link": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-38/2027-01-02/",
+   "quelle": "https://aachen-kalender.de/event/entdeckerstunden-mit-denise-und-sabine-38/2027-01-02/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "don-carlo-oper-in-vier-akten-von-giusepp-2027-01-02",
+   "typ": "event",
+   "titel": "„Don Carlo“. Oper in vier Akten von Giuseppe Verdi.",
+   "text": "In Theater Aachen. Beginn 19:00 Uhr.",
+   "lng": 6.087146,
+   "lat": 50.7725403,
+   "start": "2027-01-02",
+   "meta": "Theater Aachen · 19:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://aachen-kalender.de/event/don-carlo-oper-in-vier-akten-von-giuseppe-verdi-4/2027-01-02/",
+   "quelle": "https://aachen-kalender.de/event/don-carlo-oper-in-vier-akten-von-giuseppe-verdi-4/2027-01-02/",
+   "hinzu": "2026-12-30"
+  },
+  {
+   "id": "kaleidoskop-film-folgt-2027-02-12",
+   "typ": "event",
+   "titel": "Kaleidoskop: Film folgt",
+   "text": "In Raststätte. Beginn 20:00 Uhr.",
+   "lng": 6.0939733,
+   "lat": 50.77161,
+   "start": "2027-02-12",
+   "meta": "Raststätte · 20:00",
+   "tags": [
+    "kultur",
+    "musik"
+   ],
+   "link": "https://raststaette.org/termine/kaleidoskop-2027-02-12/",
+   "quelle": "https://raststaette.org/termine/kaleidoskop-2027-02-12/",
+   "hinzu": "2026-12-30"
   }
  ]
 }
